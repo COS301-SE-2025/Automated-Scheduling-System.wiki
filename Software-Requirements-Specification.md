@@ -1,6 +1,6 @@
 # Automated Scheduling System Requirements Specification
 
-# Table of Contents
+## Table of Contents
 - [Beta Testers Requirement Specification](#-Automated-Scheduling-System-Requirements-Specification)
 	-  [1. Background](#1.-Background)
 	- [2. Introduction ](#2-Introduction)
@@ -12,12 +12,13 @@
 	- [4. Functional Requirements](#4-Functional-Requirements)
 	- [5. Core Requirements](#5-Core-Requirements)
 	- [6. Design Requirements](#6-Design-Requirements)
+	- [7. Architectural Requirements](#7-Architectural-Requirements)
 
 
-# 1. Background & Motivation
+## 1. Background & Motivation
 In industries such as mining, worker safety and compliance depends heavily on strictly scheduled training and medical checks. However, many current systems have **hardcoded rules**, forcing companies to call in developers when a change is needed. This makes these systems inflexible and expensive to maintain. A more adaptable solution is needed. One that lets HR teams set up scheduling rules **without the use of code**. For larger companies, **manual scheduling is no longer practical**. Automating this process significantly boosts **reliability, efficiency, and compliance**. 
 
-# 2. Introduction
+## 2. Introduction
 This document will outline the requirements of the **Automated Scheduling System**. Expanding on it's purpose, functional and non-functional requirements and encompassing the systems outcomes and abilities. 
 
 
@@ -38,7 +39,7 @@ Our primary objective is to deliver a **user-friendly system** that simplifies s
 - Automated Scheduling Capstone project proposal.
 - McGraw Hill SOFTWARE ENGINEERING 2nd Edition by David C. Kung
 
-# 3. User Stories
+## 3. User Stories
 1. As a: **Generic user**  I want to:  **change my theme**  So that: **I can use either the dark or light mode of the system.**
 2.  As an: **Admin** I want to: **See all employees**  So that I can: **Manage other employees.**
 3.  As a: **Generic user** I want to: **Log in or register**  So that I can: **have access to the system.**
@@ -48,7 +49,7 @@ Our primary objective is to deliver a **user-friendly system** that simplifies s
 7. As a: **Generic user** I want to: **navigate the website** So that I can: **interact with different pages.**
 8. As an: **Employee** I want to: **receive notifications via email or SMS** So that I can: **be notified when an event has be scheduled involving me.**
  
-# 4. Functional Requirements
+## 4. Functional Requirements
 - R1 Users Authentication.
 	- R1.1 Users should be able to login to the system
 	- R1.2 Users should be able to sign up/register for the system.
@@ -99,7 +100,7 @@ The system will need to implement the following functionalities
 5. Admin UI for Rule Management – Provide a user-friendly interface for HR teams to configure scheduling rules without coding expertise. 
 6. Basic Reporting On Compliance – Generate Compliances Reports.
 
-# 6. Design Requirements 
+## 6. Design Requirements 
 
 The system will need include the following design features.
 
@@ -109,14 +110,21 @@ The system will need include the following design features.
 4. Visual Calendar Integration – Ensure Outlook/Google Calendar integration provides a visual view of scheduled appointments, but allow HR staff to resolve any conflicts directly in the system.
 
 
-# Architectural Requirements: 
-- Quality Requirements 
-- Architectural Patterns  
-- Design Patterns (Currently using ==State Reducer== for authentication of users into the system)
-- Constraints
 
 
-### 💻 **Technologies Used**:
+## 7. Architectural Requirements
+### Quality Requirements:
+We are using Github Actions for the following:
+1. Go Unit tests.
+2. React unit tests.
+3. Automated releasing of binaries for Windows and Linux with Goreleaser.
+4. We are running Go's gofmt tool to apply standard formatting so we have consistent formatting in our project.
+
+### Design Patterns (Currently using ==State Reducer== for authentication of users into the system)
+### Constraints
+
+
+## Technologies Requirements:
 ![React](https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black)![](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)![Typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
 
