@@ -114,14 +114,28 @@ The system will need include the following design features.
 
 ## 7. Architectural Requirements
 ### Quality Requirements:
-We are using Github Actions for the following:
+We are using GitHub Actions for the following:
 1. Go Unit tests.
 2. React unit tests.
-3. Automated releasing of binaries for Windows and Linux with Goreleaser.
+3. Automated releasing of binaries for Windows and Linux with GoReleaser.
 4. We are running Go's gofmt tool to apply standard formatting so we have consistent formatting in our project.
 
-### Design Patterns (Currently using ==State Reducer== for authentication of users into the system)
+### Design Patterns:
+We plan on use Strategy pattern in the future for managing multiple API's with the same type of employee data. The user can select what API they want to use to retrieve data.
+***
+React:
+1. State Reducer for authentication of users into the system
+2. Component based architecture, all UI is broken into components for example Sidebar and UserTable
+Go:
+1. Singleton: the dbInstance that is used to make database queries
+2. Our authentication middleware uses the Chain of Responsibility pattern
+
+
 ### Constraints
+1. Time Constraints: We have to meet certain functional requirements for each demo, while balancing other uni coursework and assignments
+2. Resource Availability: We don't have access to the various HR companies' API's, we need to sort this out with our client in order integrate with those APIs.
+3. Team Collaboration: Working in a group of 5 requires effective communication and task delegation.
+4. Budget Constraints: We don't have our own budget and need to rely soley on what our client can provide us. For example our client wants us to host the project on their own in-house server. 
 
 
 ## Technologies Requirements:
