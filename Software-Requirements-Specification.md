@@ -122,13 +122,12 @@ We are using GitHub Actions for the following:
 
 ### Design Patterns:
 We plan on use Strategy pattern in the future for managing multiple API's with the same type of employee data. The user can select what API they want to use to retrieve data.
-***
-React:
-1. State Reducer for authentication of users into the system
-2. Component based architecture, all UI is broken into components for example Sidebar and UserTable
-Go:
-1. Singleton: the dbInstance that is used to make database queries
-2. Our authentication middleware uses the Chain of Responsibility pattern
+* React:
+    1. State Reducer for authentication of users into the system
+    2. Component based architecture, all UI is broken into components for example Sidebar and UserTable
+* Go:
+    1. Singleton: the dbInstance that is used to make database queries
+    2. Our authentication middleware uses the Chain of Responsibility pattern
 
 
 ### Constraints
