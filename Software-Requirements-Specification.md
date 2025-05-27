@@ -18,6 +18,10 @@
 		- [8.2 Architectural Patterns](#8.2-Architectural-Patterns)
 		- [8.3 Design Patterns](#8.3-Design-Patterns)
 		- [8.4 Constraints](#8.4-Constraints)
+		- [9. Technological Requirements](#9-Technological-Requirements)
+		- [10 Diagrams](#9-Diagrams)
+		- [10.1 Domain Model](#10.1-Domian-Model)
+		- [10.2 Use Case](#10.1-Use-Case)
 
 
 # 1. Background & Motivation
@@ -175,8 +179,23 @@ We plan to use Strategy pattern in the future for managing multiple API's with t
 
 
 
-### 💻 **Technological  Requirements**:
-![React](https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black)![](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)![Typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=reactnative&logoColor=white)
+ <h3 align="Center">9. Technological  Requirements</h3>
+<div align="Center">
+ <p>Frontend</p>
+  <img src="https://skillicons.dev/icons?i=tailwindcss,typescript,react,vite"/>
+<p>Backend</p>
+    <img src="https://skillicons.dev/icons?i=go"/>
+<p>Project Management & Deployment</p>
+   <img src="https://skillicons.dev/icons?i=git,githubactions,yarn,docker"/>
+<p>Testing</p>
+    <img src="https://skillicons.dev/icons?i=vitest"/>
+</div>
 
 
+## 10. Diagrams
+
+### 10.1 Domain Model
+![Domain_model](https://github.com/user-attachments/assets/f9dbdfe4-b9ff-40cf-b2c9-c0a259f2173e)
+
+### 10.2 Use Case
 
