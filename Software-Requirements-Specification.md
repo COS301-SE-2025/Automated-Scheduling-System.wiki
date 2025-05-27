@@ -197,5 +197,11 @@ We plan to use Strategy pattern in the future for managing multiple API's with t
 ### 10.1 Domain Model
 ![Domain_model](https://github.com/user-attachments/assets/f9dbdfe4-b9ff-40cf-b2c9-c0a259f2173e)
 
-### 10.2 Use Case
+### 10.2 Use Cases
+
+![data population use case](https://github.com/user-attachments/assets/a1cf184f-3340-4978-ba61-627f06ebbb24)
+![employee management use case](https://github.com/user-attachments/assets/19f8ca4e-f598-4a06-92ed-fa3bc93979a2)
+![system customisation use case](https://github.com/user-attachments/assets/f6462e8d-a9c3-452d-8c81-256d3c5399a7)
+![Authentication use case](https://github.com/user-attachments/assets/2de6f3d6-78da-48b0-9c5b-032d622d2368)
+![calendar events use case](https://github.com/user-attachments/assets/c8617161-fe18-4608-aa4c-6252224b4b64)
 
