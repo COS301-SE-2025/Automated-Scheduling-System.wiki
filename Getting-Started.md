@@ -20,7 +20,7 @@ cp .env.example .env
 ```bash
    go mod tidy
    ```
-2. Run migrations (added users table):
+2. Run migrations:
 ```bash
    make migrate
    ```
