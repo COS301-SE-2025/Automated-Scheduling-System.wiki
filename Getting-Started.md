@@ -10,49 +10,61 @@ Update .env with postgres details
 ```bash
 cp .env.example .env
 ```
+## Prerequisites:
+- PostgreSQL is running and the target database exists
+- Your `.env` file is correctly configured to match your local database
+- Go is installed
 
-## MakeFile
+## Running the code:
+1. Install dependencies:
+```bash
+   go mod tidy
+   ```
+2. Run migrations (added users table):
+```bash
+   make migrate
+   ```
+4. Start the server 
+```bash
+    make run
+   ```
 
-Run build make command with tests
+### Run build make command with tests
 ```bash
-make all
-```
+     make all
+    ```
 
-Build the application
+### Build the application
 ```bash
-make build
-```
+    make build
+    ```
 
-Run the application
+### Create DB container
 ```bash
-make run
-```
-Create DB container
-```bash
-make docker-run
-```
+    make docker-run
+    ```
 
-Shutdown DB Container
+### Shutdown DB Container
 ```bash
-make docker-down
-```
+    make docker-down
+    ```
 
-DB Integrations Test:
+### DB Integrations Test:
 ```bash
-make itest
-```
+    make itest
+    ```
 
-Live reload the application:
+### Live reload the application:
 ```bash
-make watch
-```
+    make watch
+    ```
 
-Run the test suite:
+### Run the test suite:
 ```bash
-make test
-```
+    make test
+    ```
 
-Clean up binary from the last build:
+### Clean up binary from the last build:
 ```bash
-make clean
-```
+    make clean
+    ```
