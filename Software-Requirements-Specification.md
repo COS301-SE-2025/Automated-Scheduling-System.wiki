@@ -18,11 +18,11 @@
 		- [8.2 Architectural Patterns](#8.2-Architectural-Patterns)
 		- [8.3 Design Patterns](#8.3-Design-Patterns)
 		- [8.4 Constraints](#8.4-Constraints)
-		- [9. Technological Requirements](#9-Technological-Requirements)
-		- [10 Diagrams](#9-Diagrams)
+	- [9. Technological Requirements](#9-Technological-Requirements)
+	- [10 Diagrams](#9-Diagrams)
 		- [10.1 Domain Model](#10.1-Domian-Model)
 		- [10.2 Use Case](#10.1-Use-Case)
-
+	- [11. Service Contracts](#11.-Service-Contracts)
 
 # 1. Background & Motivation
 In industries such as mining, worker safety and compliance depends heavily on strictly scheduled training and medical checks. However, many current systems have **hardcoded rules**, forcing companies to call in developers when a change is needed. This makes these systems inflexible and expensive to maintain. A more adaptable solution is needed. One that lets HR teams set up scheduling rules **without the use of code**. For larger companies, **manual scheduling is no longer practical**. Automating this process significantly boosts **reliability, efficiency, and compliance**. 
@@ -95,7 +95,7 @@ Our primary objective is to deliver a **user-friendly system** that simplifies s
 	- R7.2 Users should be able to receive notifications when they reset their password
 	- R7.3 The system should be able to automatically send notifications according to schedules
 
-## 5. Core Requirements
+# 5. Core Requirements
 The system will need to implement the following functionalities
 1. Employee Data Integration – Fetch employee details from external APIs or HR systems for scheduling decisions. 
  2. Rule-Based Scheduling – Allow businesses to define scheduling rules via a custom DSL or rule system. 
@@ -143,22 +143,22 @@ The system will need to include the following design features.
 
 ### 8.2 Architectural Patterns
 
-- #### Proposed Architecture:
+- **Proposed Architecture**:
 	- We plan to use a **Modular Monolith** for the backend portion of our application (Go API) combined with a **Client-Server** architecture for the frontend (React) and mobile app (React Native).
 
-- #### Explanation of Client-Server Architecture:
+-  **Explanation of Client-Server Architecture:**
 	- Clients: React Web App, React Native Mobile App.
 	- Server: Go API.
 	- Communication through: REST APIs.
 
-- #### Explanation of Modular Monolith Architecture:
+- **Explanation of Modular Monolith Architecture:**
 	- **Presentation/API Layer** : Receives HTTP requests, validates input, and calls the appropriate service.
 	- **Service/Application Layer** : Arranges the operations of the business(rules), uses domain entities, and interacts directly with the data access layer. It will also include the core scheduling logic, rule evaluation, and integration with external services.
 	- **Domain Layer** : Defines the core business objects ( Employee, Schedule, Rule or an Event) and their associated logic. The Domain-Specific Language (DSL)/rule engine will specifically interact with these objects.
 	- **Data Access Layer** : Handles all communication with the database and external APIs.
 	- This will allow for the Go portion of our program to be deployed logically as a unit, but physically as interconnected layers.   
 
-- #### Database (PostgreSQL):
+- **Database (PostgreSQL):**
 	- Due to its standard relational database design. This will allow us to use proper indexing for enhanced query performance and enforce relational integrity.
 
 ### 8.3 Design Patterns:
@@ -205,3 +205,18 @@ We plan to use Strategy pattern in the future for managing multiple API's with t
 ![Authentication use case](https://github.com/user-attachments/assets/2de6f3d6-78da-48b0-9c5b-032d622d2368)
 ![calendar events use case](https://github.com/user-attachments/assets/c8617161-fe18-4608-aa4c-6252224b4b64)
 
+# 11.Service Contracts:
+- ### ORACLE API 
+	> Sends a request to the ORACLE API to retrieve their employees data. This data is then used to populate our databases and create users of the application.
+	- ORACLE was identified by our client as one of the major external HR APIs that we will be using to pull data from, as a large number of companies use ORACLE's HR system to  manage and store their business data. Their API responses are also standardised, allowing us to create a generic solution. 
+- ### SAGE API 
+	> Sends a request to the SAGE API to retrieve their employees data. This data is then used to populate our databases and create users of the application.
+	- SAGE was another external HR API identified by our client that we will be using to pull data from. This is due to the same reasons as ORACLEs API. A large number of companies store businesses data on the platform.
+- ### SMTP.gmal.com
+	> Allows us to use Googles deafulte routing server to send emails to users when they forget their password. Uses the SMTP protocol to talk to googles server that then forwards the email for us to the relevant user.
+
+- ### SMS sending services
+	> We are exploring our options for sending SMSs to users about their scheduled events. We plan to either set up our backend to send messages through WhatsApp and Telegram or to use sendmode.co.za.
+
+- ### Hosting Services
+	- Our client has said that the final product will be run using their in-house server which we do not have access to. However for the purpose of  deploying our product on a server we will most likely be using a hosting service such as Firebase, Azure or aws.
