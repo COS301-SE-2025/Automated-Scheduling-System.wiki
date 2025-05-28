@@ -195,7 +195,7 @@ We plan to use Strategy pattern in the future for managing multiple API's with t
 ## 10. Diagrams
 
 ### 10.1 Domain Model
-![Domain_model](https://github.com/user-attachments/assets/f9dbdfe4-b9ff-40cf-b2c9-c0a259f2173e)
+![Domain modal Final](https://github.com/user-attachments/assets/30195501-1084-407b-913f-1470dd98b3c9)
 
 ### 10.2 Use Cases
 
