@@ -26,6 +26,7 @@ cp .env.example .env
    ```
 4. Start the server 
 ```bash
+    npm install yarn --global
     make run
    ```
 
