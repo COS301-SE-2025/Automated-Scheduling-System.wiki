@@ -9,15 +9,18 @@
 		- [2.3 Objectives](#2.3-Objectives)
 		- [2.4 References](#2.3-References)
 	- [3. User Stories](#3-User-Stories)
-	- [4. Functional Requirements](#4-Functional-Requirements)
-	- [5. Core Requirements](#5-Core-Requirements)
-	- [6. Design Requirements](#6-Design-Requirements)
-	- [7.Wow Factors](#7-Wow-Factors)
-	- [8.Architectural Requirements](#8-Architectural-Requirements)
-		- [8.1 Quality Requirements](#8.1-Quality-Requirements)
-		- [8.2 Architectural Patterns](#8.2-Architectural-Patterns)
-		- [8.3 Design Patterns](#8.3-Design-Patterns)
-		- [8.4 Constraints](#8.4-Constraints)
+	- [4. User Characteristics](#4-User-Characteristics)
+		- [4.1 Explanation of each User](#4.1-Explanation-of-each-User)
+		- [4.2 Contrasting characteristics of HR, Admin and Employee users](#4.2-Contrasting-characteristics-of-HR-Admin-and-Employee-users)
+	- [5. Functional Requirements](#5-Functional-Requirements)
+	- [6. Core Requirements](#6-Core-Requirements)
+	- [7. Design Requirements](#7-Design-Requirements)
+	- [8.Wow Factors](#8-Wow-Factors)
+	- [9.Architectural Requirements](#9-Architectural-Requirements)
+		- [9.1 Quality Requirements](#9.1-Quality-Requirements)
+		- [9.2 Architectural Patterns](#9.2-Architectural-Patterns)
+		- [9.3 Design Patterns](#9.3-Design-Patterns)
+		- [9.4 Constraints](#9.4-Constraints)
 	- [9. Technological Requirements](#9-Technological-Requirements)
 	- [10 Diagrams](#9-Diagrams)
 		- [10.1 Domain Model](#10.1-Domian-Model)
@@ -32,11 +35,11 @@ This document will outline the requirements of the **Automated Scheduling System
 
 
 ### 2.1 Purpose:
-Our system's main goal will be to automate the process of creating events, scheduling them and informing the relevant parties of the newly scheduled event. 
+Our system's main goal will be to automate the process of creating events, scheduling them and informing the relevant parties of the newly scheduled event. Along with providing the company with a custom rule builder for all business relate rules, allowing HR teams to ensure company compliance and improve event attendance.  
 
 
 ### 2.2 Project Scope
-The system itself allows HR teams to pull data from external APIs, allowing the system to evaluate employee data and suggest events that HR can then approve for their employees. As well as the suggested schedules, HR is able to create their own rules that determine schedules through a custom DSL that will be complex in it's underlying implementation but simple on the frontend. The system automatically notifies all the relevant parties and adds this event to a calendar. By storing rules externally in a database, our system is able to automatically schedule these events with minimal human involvement. It generates reports and keeps historical records, which are vital for audits and provide valuable insights into operations. This ultimately ensures long-term compliance and a safer workforce.
+The system itself allows for a company to register with Discon and place their employee data with the Automated Scheduling System. From this the company is able to register their employees and start using the system. HR is able to create their own rules that determine schedules through a custom DSL that will be complex in it's underlying implementation but simple on the frontend. After the business have been created, the system will suggest events to the HR team that they can then approve for scheduling. The system automatically notifies all the relevant parties and adds this event to a calendar. By storing rules externally in a database, our system is able to automatically schedule these events with minimal human involvement. It generates reports and keeps historical records, which are vital for audits and provide valuable insights into operations. This ultimately ensures long-term compliance and a safer workforce.
 
 ### 2.3 Objectives
 Our primary objective is to deliver a **user-friendly system** that simplifies scheduling for HR teams. The system is designed to be **generic enough for broad application**, initially focusing on the mining sector but with the flexibility to be adapted to any organization or company. A core objective is to ensure that **no manual code alterations are needed** to modify the system's scheduling rules.
@@ -52,13 +55,45 @@ Our primary objective is to deliver a **user-friendly system** that simplifies s
 1. As a: **Generic user**  I want to:  **change my theme**  So that: **I can use either the dark or light mode of the system.**
 2.  As an: **Admin** I want to: **See all employees**  So that I can: **Manage other employees.**
 3.  As a: **Generic user** I want to: **Log in or register**  So that I can: **have access to the system.**
-4.  As an: **Admin** I want to: **Fetch employee data from Oracle's API** So that I can: **have access to their data and populate the systems databases.**
+4.  As an: **Admin** I want to: **Get employee data from another companies database** So that I can: **have access to their data and populate the systems databases.**
 5. As a: **Generic user** I want to: **view my calendar** So that I can: **see upcoming scheduled events.**
 6. As a: **Generic user** I want to: **log in or register using my sage account**  So that I can: **use the same credentials on multiple platforms.**
 7. As a: **Generic user** I want to: **navigate the website** So that I can: **interact with different pages.**
 8. As an: **Employee** I want to: **receive notifications via email or SMS** So that I can: **be notified when an event has been scheduled involving me.**
- 
-# 4. Functional Requirements
+9. As an: **Admin** I want to: **be able to add events to the calendar** So that I can: **have 1 or more events happening within the business.**   
+10. As an: **Admin** I want to: **be able to remove events from the calendar** So that I can: **delete an event that may no longer be feasible for the business.**
+11. As an: **Admin** I want to: **be able to edit events on the calendar** So that I can: **alter the details regarding an event if this is necessary.**
+12. As an: **Generic user** I want to: **be able to view the landing page** So that I can: **see what capabilities the system has to offer.**
+13. As a: **Generic user** I want to: **be able to see the help menu** So that I can: **see if there is any guide on how to use the system or if I can resolve my current issue using the help menu.**
+14. As a: **Generic user** I want to: **be able to receive a reset password link**  So that I can : **reset my password if I forget my current one.**
+15. As a: **Admin** I want to: **use the dashboard to see statistics throughout the system or reports** So that I can : **gauge how well the business is doing and if everyone is complying to the business rules.**
+16. As a: **Generic User** I want to: **use the dashboard to see general functionalities of the system** So that I can : **get a better overview of the entire system.**
+17. As an: **Admin or HR user**  I want to: **have a way to structure or store rules** So that: **the UI can load and save new rules**
+18. As a: **Generic user** I want to : **See all my events laid out on a page** so that I can : **see all my on events a single page in a visually pleasing way.**
+
+
+# 4. User Characteristics 
+1. HR user 
+2. Employee user 
+3. Admin user
+### 4.1 Explanation of each user
+- **HR User** :
+	- The main actors of the system that will be able to use majority of the systems functionalities, such as the rule system and scheduling events. They will also be able to manage Employees of the system (they will only be able to manage company specific users.)
+- **Employee User** :
+	- Another actor of the system, who will mainly use the system to check events on their calendar. They will also receive notifications through the system, whether it is an email or an SMS.
+- **Admin User**
+	- Another actor of the system, who will mainly use the system to to manage the other 2 users. They will have access to the users page which allows them to add people to the system so that they are able to sign up or remove those that no longer work for the company.
+
+### 4.2 Contrasting characteristics of HR, Admin and Employee users
+
+| **Criteria**                                  | **HR**                                                                                                                                                                                                                          | **Employee**                                                                                                                                                                   | Admin                                                                                                                                                                                |
+| --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Interface                                     | Interacts with the desktop version of the application via a web interface.                                                                                                                                                      | Interacts mainly with the mobile version of the system but they are also able to use the desktop version if necessary.                                                         | Interacts with the desktop version of the application via a web interface.                                                                                                           |
+| Usage                                         | Creating rules for the business. Add employees to the system. Remove employees from the system. Schedule events. Add/Remove events from the calendar. Send out Emails/SMSs. Confirm their attendance to an event.               | View events on their calendar. Receive Emails/SMSs. Confirm their attendance to an event. View an overview of their events on the events page(Different to the calendar view). | Remove any types of users. Add any types of users, as well as being able to edit these users details. They will also be able to view all the features that HRs can.                  |
+| Customisation                                 | Can customise how events are scheduled or what rules the system should be using to notify users of their relevant events, using the rule creation system. They can also change the theme of the application from light to dark. | Employees won't customise the system, except for the theme they use (light/dark.)                                                                                              | They will not typically customise anything within the system but may also have the option to use the a light or dark theme.                                                          |
+| Reports and analysis                          | Will be able to see statistics on the dashboard page(Such as the percentage of people who are scheduled to be in events, vs those who actually attended the events.)                                                            | The dashboard statistics will not be shown to the employees.                                                                                                                   | Will be able to see statistics on the dashboard page(Such as the percentage of people who are scheduled to be in events, vs those who actually attended the events.)                 |
+| User experience and<br>technical requirements | The HR user will only need to learn how to make business rules using the intuitive GUI. The HR user will not need to know any of the underlying implementation as to how these rules are implemented within the system.         | The employee users do not need any prior technical experience to use the system. They will only be using the system for it basic calendar, event, and email/sms services.      | The admin will not need to learn much about the system. they will be able to view the same system that HR does, but they will typically only need to know how to use the users page. |
+# 5. Functional Requirements
 - R1 Users Authentication.
 	- R1.1 Users should be able to login to the system
 	- R1.2 Users should be able to register for the system.
@@ -84,27 +119,42 @@ Our primary objective is to deliver a **user-friendly system** that simplifies s
 	- R5.3 Admins/HR teams should be able to configure events.
 	- R5.4 Admins/HR teams should be able to approve event scheduling.
 	- R5.5 Admins/HR teams should be able to delete events.
-	- R5.6 Users should be able to link the calendar to an external calendar (like google calendar)
-	- R5.7 The system should populate the calendar with events
+	- R5.6 Admins/HR teams should be able to edit event details.
+	- R5.7 Users should be able to link the calendar to an external calendar (like google calendar)
+	- R5.8 The system should populate the calendar with events
 - R6 Data population 
-	- R6.1 Admins/HR teams should be able to supply API keys. 
-	- R6.2 The system should be able to pull employee data from an external APIs to populate employee information.
+	- R6.1 Admins/HR teams should be able to add employees to the system by adding their credentials to the users database. 
+	- R6.2 The system should be able to populate its own database based on the database provided by Discon when a company registers with them.
 	- R6.3 The system should be able to automatically schedule events
 - R7 Notifications
 	- R7.1 Users should be able receive notifications of their scheduled events.
 	- R7.2 Users should be able to receive notifications when they reset their password
 	- R7.3 The system should be able to automatically send notifications according to schedules
+- R8 System Navigation & Information
+    - R8.1 Users should be able to navigate to different pages within the system.
+    - R8.2 Users should be able to view a landing page detailing the system's capabilities.
+    - R8.3 Users should be able to access a help menu or guide for system usage and issue resolution.
+- R9 Reporting & Dashboard
+    - R9.1 Admins should be able to view system statistics and reports on a dashboard.
+    - R9.2 Generic users should be able to view general system functionalities on a dashboard.
+- R10 Business Rule Management
+    - R10.1 Admins or HR users should be able to define and store business rules.
+    - R10.2 The system's UI should be able to load and save new business rules.
+    - R10.3 The system should be able use the business rules to suggest new possible events.
+- R11 Events Page
+	- R11.1 Generic users should be able to view all of their events on a single page in a visually aesthetic manner.
+	- R11.2 Admin users should be able to see all events within the system on their view of the events page.
 
-# 5. Core Requirements
+# 6. Core Requirements
 The system will need to implement the following functionalities
-1. Employee Data Integration – Fetch employee details from external APIs or HR systems for scheduling decisions. 
+1. Employee Data Integration – Integrating an existing companies employee data into the Automated Scheduling System through the use of staging tables. 
  2. Rule-Based Scheduling – Allow businesses to define scheduling rules via a custom DSL or rule system. 
  3. Automated Scheduling & Enforcement – Auto-schedule training and compliance checks without manual intervention, ensuring regulatory compliance. 
 4. Notification System – Send SMS and/or email notifications to employees about their scheduled sessions. 
 5. Admin UI for Rule Management – Provide a user-friendly interface for HR teams to configure scheduling rules without coding expertise. 
 6. Basic Reporting On Compliance – Generate Compliances Reports.
 
-# 6. Design Requirements 
+# 7. Design Requirements 
 
 The system will need to include the following design features.
 
@@ -113,74 +163,15 @@ The system will need to include the following design features.
 3. Issue Resolution in-App – If a scheduling conflict or issue arises, HR staff should be able to resolve it directly within the app without requiring external intervention. 
 4. Visual Calendar Integration – Ensure Outlook/Google Calendar integration provides a visual view of scheduled appointments, but allow HR staff to resolve any conflicts directly in the system.
 
-# 7. Wow Factor 
-- Based on the proposed wow factors listed by DISCON Specialists, we have opted to create a mobile applications for employees where they will be able to:
+# 8. Wow Factor 
+- Based on the proposed wow factors listed by DISCON Specialists, we have opted to create a mobile application for employees where they will be able to:
 	- View schedules
 	- Receive notifications
 	- Confirm their attendance
 - To create the mobile application we have chosen to use React Native such that it is deployable to both android and IOS.       
 
-# 8. Architectural Requirements
-### 8.1 Quality Requirements:
-
-- Performance,
-	- The response time of the system should not exceed x (Need to clarify with client about their in house server speeds) seconds under typical workload.
-
-- Reliability,
-	- The system must operate continuously without unscheduled downtime during operational hours, except for planned maintenance windows.
-
-- Scalability,
-	- The system must be capable of handling a typical workloads of x(Also need to clarify with client) simultaneous inquiries
-
-- Security,
-	- The contents of the application should be protected from malicious attacks as well as protecting the privacy of its users. Currently all passwords stored in the database are hashed using bcrypt.
-
-- Maintainability,
-	- The system's codebase should be modular and adhere to widely accepted coding standards, making it easy for new developers to understand and modify.
-
-- Usability,
-	- The application should have a user friendly interface allowing users to easily navigate and understand the system.
-
-### 8.2 Architectural Patterns
-
-- **Proposed Architecture**:
-	- We plan to use a **Modular Monolith** for the backend portion of our application (Go API) combined with a **Client-Server** architecture for the frontend (React) and mobile app (React Native).
-
--  **Explanation of Client-Server Architecture:**
-	- Clients: React Web App, React Native Mobile App.
-	- Server: Go API.
-	- Communication through: REST APIs.
-
-- **Explanation of Modular Monolith Architecture:**
-	- **Presentation/API Layer** : Receives HTTP requests, validates input, and calls the appropriate service.
-	- **Service/Application Layer** : Arranges the operations of the business(rules), uses domain entities, and interacts directly with the data access layer. It will also include the core scheduling logic, rule evaluation, and integration with external services.
-	- **Domain Layer** : Defines the core business objects ( Employee, Schedule, Rule or an Event) and their associated logic. The Domain-Specific Language (DSL)/rule engine will specifically interact with these objects.
-	- **Data Access Layer** : Handles all communication with the database and external APIs.
-	- This will allow for the Go portion of our program to be deployed logically as a unit, but physically as interconnected layers.   
-
-- **Database (PostgreSQL):**
-	- Due to its standard relational database design. This will allow us to use proper indexing for enhanced query performance and enforce relational integrity.
-
-### 8.3 Design Patterns:
-We plan to use Strategy pattern in the future for managing multiple API's with the same type of employee data. The user can select what API they want to use to retrieve data.
-* React:
-    1. State Reducer for authentication of users into the system
-    2. Component based architecture, all UI is broken into components for example Sidebar and UserTable
-* Go:
-    1. Singleton: the dbInstance that is used to make database queries
-    2. Our authentication middleware uses the Chain of Responsibility pattern
-
-
-### 8.4 Constraints
-1. Time Constraints: We have to meet certain functional requirements for each demo, while balancing other university coursework and assignments
-2. Resource Availability: We don't have access to the various HR companies' API's, we need to sort this out with our client in order to integrate with those APIs.
-3. Team Collaboration: Working in a group of 5 requires effective communication and task delegation.
-4. Budget Constraints: We don't have our own budget and need to rely solely on what our client can provide us. For example our client wants us to host the project on their own in-house server. 
-
-
-
- <h3 align="Center">9. Technological  Requirements</h3>
-<div align="Center">
+ <h3 >9. Technological  Requirements</h3>
+<div >
  <p>Frontend</p>
   <img src="https://skillicons.dev/icons?i=tailwindcss,typescript,react,vite"/>
 <p>Backend</p>
@@ -206,12 +197,10 @@ We plan to use Strategy pattern in the future for managing multiple API's with t
 ![calendar events use case](https://github.com/user-attachments/assets/c8617161-fe18-4608-aa4c-6252224b4b64)
 
 # 11.Service Contracts:
-- ### ORACLE API 
-	> Sends a request to the ORACLE API to retrieve their employees data. This data is then used to populate our databases and create users of the application.
-	- ORACLE was identified by our client as one of the major external HR APIs that we will be using to pull data from, as a large number of companies use ORACLE's HR system to  manage and store their business data. Their API responses are also standardised, allowing us to create a generic solution. 
-- ### SAGE API 
-	> Sends a request to the SAGE API to retrieve their employees data. This data is then used to populate our databases and create users of the application.
-	- SAGE was another external HR API identified by our client that we will be using to pull data from. This is due to the same reasons as ORACLEs API. A large number of companies store businesses data on the platform.
+
+- ### Flowgear
+	>Allows us to use create staging tables that we can use to import a companies employee data into our system.
+
 - ### SMTP.gmal.com
 	> Allows us to use Googles deafulte routing server to send emails to users when they forget their password. Uses the SMTP protocol to talk to googles server that then forwards the email for us to the relevant user.
 
