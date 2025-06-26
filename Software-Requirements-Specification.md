@@ -16,11 +16,6 @@
 	- [6. Core Requirements](#6-Core-Requirements)
 	- [7. Design Requirements](#7-Design-Requirements)
 	- [8.Wow Factors](#8-Wow-Factors)
-	- [9.Architectural Requirements](#9-Architectural-Requirements)
-		- [9.1 Quality Requirements](#9.1-Quality-Requirements)
-		- [9.2 Architectural Patterns](#9.2-Architectural-Patterns)
-		- [9.3 Design Patterns](#9.3-Design-Patterns)
-		- [9.4 Constraints](#9.4-Constraints)
 	- [9. Technological Requirements](#9-Technological-Requirements)
 	- [10 Diagrams](#9-Diagrams)
 		- [10.1 Domain Model](#10.1-Domian-Model)
@@ -186,7 +181,8 @@ The system will need to include the following design features.
 ## 10. Diagrams
 
 ### 10.1 Domain Model
-![Domain modal Final](https://github.com/user-attachments/assets/30195501-1084-407b-913f-1470dd98b3c9)
+![Domain_model_demo_2](https://github.com/user-attachments/assets/0545580f-0a27-4462-b837-25f883519e2d)
+
 
 ### 10.2 Use Cases
 
