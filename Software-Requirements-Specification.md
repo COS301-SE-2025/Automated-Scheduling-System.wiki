@@ -186,11 +186,10 @@ The system will need to include the following design features.
 
 ### 10.2 Use Cases
 
-![data population use case](https://github.com/user-attachments/assets/a1cf184f-3340-4978-ba61-627f06ebbb24)
-![employee management use case](https://github.com/user-attachments/assets/19f8ca4e-f598-4a06-92ed-fa3bc93979a2)
-![system customisation use case](https://github.com/user-attachments/assets/f6462e8d-a9c3-452d-8c81-256d3c5399a7)
-![Authentication use case](https://github.com/user-attachments/assets/2de6f3d6-78da-48b0-9c5b-032d622d2368)
-![calendar events use case](https://github.com/user-attachments/assets/c8617161-fe18-4608-aa4c-6252224b4b64)
+![auth_use_case](https://github.com/user-attachments/assets/c05626f0-c718-4b0b-9c54-784da6314b57)
+![calendar_events_use_case](https://github.com/user-attachments/assets/7faee78a-6b51-4c5a-92e3-12ac0d0f3535)
+![emploee_management_use_case](https://github.com/user-attachments/assets/5c8647de-8436-4036-812a-5dbe64225dfc)
+![theme_use_case](https://github.com/user-attachments/assets/17b0615e-1252-4eb1-835b-fea6ba987a21)
 
 # 11.Service Contracts:
 
