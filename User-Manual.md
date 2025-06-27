@@ -51,7 +51,22 @@ The authentication page allows registered users to access the system.
 *   **Pink Arrow:** The **Sign in** button. Click this after entering your credentials to log into your account.
 *   **Red Arrow:** A floating action button, likely for **Support** or help.
 
-> **Note:** The **Sign Up** and **Forgot Password** pages follow a similar layout, containing input fields and a submission button to complete the respective actions.
+### Resetting Your Password
+
+If you forget your password, you can reset it from the login page. This is the process for resetting your password:
+
+![Forgot password](https://github.com/user-attachments/assets/348df397-3f04-4e9d-aaff-b4f7f6574ec1)
+
+1.  Click the **Forgot your password?** link (indicated by the Blue Arrow on the login page).
+2.  You will be directed to enter your account's email address and will receive a message with a link to reset your password.
+3.  After clicking the link in your email, you will be taken to the "Reset your password" page.
+
+
+
+*   **Red Arrows:** Enter your new password in the "Password" field and then enter it again in the "Confirm Password" field to verify.
+*   **Green Arrow:** Click the **Reset Password** button to save your new password. You can now log in using your updated credentials.
+
+> **Note:** The **Sign Up** page follows a similar layout to the login page, containing input fields for creating your account and a submission button.
 
 ---
 ## 3. Dashboard
