@@ -7,7 +7,9 @@ Make sure docker is installed and setup - check out this article to install Dock
 
 ### Create docker-compose file
 # Create app directory
+```
 mkdir -p ~/scheduling-app && cd ~/scheduling-app
+```
 
 # Create docker-compose.prod.yml
 ```
@@ -83,9 +85,9 @@ EOF
 ### Run project
 * `docker-compose -f docker-compose.prod.yml up -d`
 
-# 3. Run production stack
-docker-compose -f docker-compose.prod.yml up -d
 
+
+***
 
 
 ## Development
