@@ -1,5 +1,5 @@
 ## Deployment
-Make sure docker is installed and setup - check out this article if it isn't 
+Make sure docker is installed and setup - check out this article to install Docker on linux: [Docker Install](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Docker-Install)
 
 ### Pull docker images
 * `docker pull johnakrause/scheduling-frontend:latest`
