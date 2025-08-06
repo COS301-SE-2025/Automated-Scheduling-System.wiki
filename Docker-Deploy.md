@@ -5,6 +5,69 @@ Make sure docker is installed and setup - check out this article to install Dock
 * `docker pull johnakrause/scheduling-frontend:latest`
 * `docker pull johnakrause/scheduling-backend:latest`
 
+### Create docker-compose file
+# Create app directory
+mkdir -p ~/scheduling-app && cd ~/scheduling-app
+
+# Create docker-compose.prod.yml
+```
+cat > docker-compose.prod.yml << 'EOF'
+services:
+  app:
+    image: johnakrause/scheduling-backend:latest  # Pulls from Docker Hub
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      APP_ENV: production
+      PORT: 8080
+      BLUEPRINT_DB_HOST: psql_bp
+      BLUEPRINT_DB_PORT: 5432
+      BLUEPRINT_DB_DATABASE: ${BLUEPRINT_DB_DATABASE}
+      BLUEPRINT_DB_USERNAME: ${BLUEPRINT_DB_USERNAME}
+      BLUEPRINT_DB_PASSWORD: ${BLUEPRINT_DB_PASSWORD}
+      BLUEPRINT_DB_SCHEMA: ${BLUEPRINT_DB_SCHEMA}
+    depends_on:
+      psql_bp:
+        condition: service_healthy
+    networks:
+      - blueprint
+
+  frontend:
+    image: johnakrause/scheduling-frontend:latest  # Pulls from Docker Hub
+    restart: unless-stopped
+    depends_on:
+      - app
+    ports:
+      - "80:5173"
+    networks:
+      - blueprint
+
+  psql_bp:
+    image: postgres:15-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${BLUEPRINT_DB_DATABASE}
+      POSTGRES_USER: ${BLUEPRINT_DB_USERNAME}
+      POSTGRES_PASSWORD: ${BLUEPRINT_DB_PASSWORD}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${BLUEPRINT_DB_USERNAME} -d ${BLUEPRINT_DB_DATABASE}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - blueprint
+
+volumes:
+  postgres_data:
+
+networks:
+  blueprint:
+EOF
+```
+
 ### Create production .env
 ```
 cat > .env << EOF
