@@ -1,6 +1,17 @@
 ## Deployment
 Make sure docker is installed and setup - check out this article to install Docker on linux: [Docker Install](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Docker-Install)
 
+## Method 1(Recommended for single server) - Local Deployment:
+
+### Git clone repo
+* `git clone https://github.com/COS301-SE-2025/Automated-Scheduling-System.git`
+* `cd Automated-Scheduling-System && cp .env.example .env` - Make sure to edit .env file if default ports are in use
+
+### Build and run containers
+* `docker-compose up --build -d`
+
+## Method 2(More scalable and intended for when there are multiple servers - it is deprecated for now) - Cloud Platform Deployment:
+
 ### Pull docker images
 * `docker pull johnakrause/scheduling-frontend:latest`
 * `docker pull johnakrause/scheduling-backend:latest`
