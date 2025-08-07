@@ -11,9 +11,10 @@ Update .env with postgres details
 cp .env.example .env
 ```
 ## Prerequisites:
-- PostgreSQL is running and the target database exists
+- PostgreSQL is running and the target database exists - you can run postgres database with: `docker-compose up -d scheduling_db`
 - Your `.env` file is correctly configured to match your local database
-- Go is installed
+- Node version 22.18.0
+- Go is installed and in PATH
 
 ## Running the code:
 1. Install dependencies:
