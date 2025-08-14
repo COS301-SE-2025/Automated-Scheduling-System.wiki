@@ -148,7 +148,7 @@ The following quality attributes (non-functional requirements) are prioritized t
 
 ### 4.1 Architectural Diagram
 
-
+#### **Please open in a new tab for ease of viewing.**
 
 <img width="5400" height="1300" alt="Architecture_diagram drawio" src="https://github.com/user-attachments/assets/9611332d-06d3-40b1-9e86-f907ca23ea66" />
 
