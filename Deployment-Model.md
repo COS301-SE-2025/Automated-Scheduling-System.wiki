@@ -1,4 +1,7 @@
 # Deployment Model
+
+#### Please open in new tab for ease of viewing
+
 <img width="2000" height="475" alt="Demployment_model" src="https://github.com/user-attachments/assets/b7b810dc-fed7-4475-b11f-ec886dafb37c" />
 
 ## 🚀 CI/CD Deployment Workflow Summary
