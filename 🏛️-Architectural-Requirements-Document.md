@@ -38,12 +38,17 @@ In close collaboration with the client, the team established the system's **qual
 
 - **Chosen Architectures**:
     - **Backend (Go API)**: A **Modular Monolith** architecture.
-    - **Frontend (React) & Mobile (React Native)**: A **Client-Server** architecture.
+    - **Frontend (React) & Mobile (React Native)**: A **Client-Server** architecture using the **Model-View-ViewModel (MVVM)** pattern.
 
 - **Explanation of Client-Server Architecture**:
     - **Clients**: React Web App, React Native Mobile App.
     - **Server**: Go API.
     - **Communication**: REST APIs.
+
+- **Explanation of the MVVM architectural pattern**
+	- **View**: UI components, forms, layouts, and the presentational parts of pages that render the entire UI.  
+	- **ViewModel**: Contexts such as the AuthContext , ThemeContext and custom hooks (useAuth, useTheme, useFetch) hold state, side-effects, and UI-facing logic; pages often act as “containers” that bind view-model data to views.  
+	- **Model**: services (api.ts, auth.ts, eventService.ts, userService.ts, competencyService.ts, etc.) plus types (src/types) encapsulate data access and domain DTOs.
 
 - **Explanation of Modular Monolith Architecture**:
     - **Presentation/API Layer**: Receives HTTP requests, validates input, and calls the appropriate service.
@@ -148,10 +153,9 @@ The following quality attributes (non-functional requirements) are prioritized t
 
 ### 4.1 Architectural Diagram
 
-#### **Please open in a new tab for ease of viewing.**
+### Please open in a new tab for ease of viewing.
 
-<img width="5400" height="1300" alt="Architecture_diagram drawio" src="https://github.com/user-attachments/assets/9611332d-06d3-40b1-9e86-f907ca23ea66" />
-
+<img width="4500" height="2000" alt="Architecture_diagram_Final_V2" src="https://github.com/user-attachments/assets/bc5458bb-b01a-4085-a203-5440db6141b2" />
 
 ### 4.2 Architectural Patterns
 
@@ -165,9 +169,9 @@ The Automated Scheduling System consists of 4 main systems:
 -   **Database**:
     -   Our internal ORDBMS used to manage employee data, create rules, schedules, and automate processes.
 -   **Discon Database**:
-    -   An external database containing company information for our system.
+    -   An external database containing company information for our system. Such as their employee information, competencies and already existing events.
 
-The frontend (Web or Mobile) uses a **Client-Server** architecture with a backend built as a **Modular Monolith.** Within the backend of our application our different services are structured as a **Layered (or N-Tier) Architecture**. Each feature (`auth`, `event`, `competency`, etc.) is a self-contained package that follows a consistent internal structure.
+The overall system employs a **Client-Server** architecture. The frontend clients (React and React Native) are structured internally using the **Model-View-ViewModel (MVVM)** pattern. The backend is built as a **Modular Monolith**, with its internal logic organized using a **Layered (or N-Tier) Architecture**. Each backend feature (auth, event, competency, etc.) is a self-contained module that follows this layered structure.
 
 #### Justification for the Client-Server Architecture
 Separating the frontend and backend into a client-server model allows us to build a modern, flexible application for the following reasons:
@@ -180,6 +184,8 @@ Separating the frontend and backend into a client-server model allows us to buil
 
 -   **4. Enhanced Security**: All sensitive information (database credentials, secret keys, complex business rules) resides securely on the server. The client can only interact with data through the well-defined and controlled REST API, which handles authentication and authorization for every request.
 
+
+
 #### Justification for the Modular Monolith Architecture
 A Modular Monolith for the Go backend prioritizes simplicity and structure, especially in the early-to-mid stages of our project.
 
@@ -190,6 +196,15 @@ A Modular Monolith for the Go backend prioritizes simplicity and structure, espe
     -   **Low Coupling**: Modules interact through well-defined interfaces, meaning a change inside one module is less likely to affect others, enhancing maintainability.
 
 -   **3. Simplified Development and Debugging**: A developer can trace a request from the API endpoint through all layers within a single application and IDE. Database transactions are also straightforward, as an operation using multiple domain objects can be wrapped into a single, ACID-compliant transaction.
+
+#### Justification for the Model-View-ViewModel (MVVM) Architecture
+For our frontend applications (React and React Native), we have adopted the MVVM architectural pattern. This choice provides a robust structure for managing UI complexity and state, directly supporting our key quality requirements:
+
+- **1. Enhanced Maintainability and Testability**: This is the main benefit. MVVM enforces a strict separation between the UI (View) and the presentation logic/state (ViewModel). This decoupling makes the codebase significantly easier to understand, debug, and safely modify. Crucially, it allows the ViewModel—which contains the bulk of the client-side logic—to be unit-tested in isolation without needing to render any UI. This is essential for achieving our Maintainability requirement.
+    
+- **2. Facilitates Parallel Development**: The clear boundaries between the View and ViewModel allow team members to work on different parts of a feature simultaneously with minimal conflict. A developer focused on UI/UX can build the View components while another implements the state management and user interaction logic in the ViewModel, accelerating our development process.
+    
+- **3. Supports Higher Usability** : By abstracting complex state management and data-fetching logic into the ViewModel, our UI developers are free to concentrate exclusively on building a clean, responsive, and intuitive user experience in the View. This focus helps ensure the final product is easy to navigate for HR users, directly supporting our usability goals.
 
 #### Justification for the Layered (N-Tier) Architecture
 Applying a Layered Architecture within each module of our Go backend provides a structured and maintainable way to organize the internal logic. This pattern allows us to achieve our quality requirements, especially maintainability and testability.
