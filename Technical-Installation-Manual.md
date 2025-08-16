@@ -123,8 +123,13 @@ If you are using a reverse proxy like Nginx, make sure to forward the traffic on
 
 This method builds the Docker images from the source code on your machine and starts all services.
 
-1.  Ensure you are in the root directory of the project (`Automated-Scheduling-System`).
-2.  Run the following command to build and start the containers in the background (detached mode):
+1.  Change API environment variable in the frontend folder. On production the API_BASE_URL should be set to: "/api"
+    ```bash
+    cd frontend/
+    cp .env.example .env
+    ```
+2.  Ensure you are in the root directory of the project (`Automated-Scheduling-System`).
+3.  Run the following command to build and start the containers in the background (detached mode):
     ```bash
     docker-compose up --build -d
     ```
@@ -138,7 +143,7 @@ This method builds the Docker images from the source code on your machine and st
     ![image](https://github.com/user-attachments/assets/562b432b-3e91-4eb2-9308-8748cea687e8)
     > 💡 You should see similar output
 
-3.  **Verify the Installation:**
+4.  **Verify the Installation:**
     *   Check that all containers are running with the `docker-compose ps` command:
         ```bash
         docker-compose ps
