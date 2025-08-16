@@ -17,7 +17,7 @@
 	- [7. Design Requirements](#7-Design-Requirements)
 	- [8.Wow Factors](#8-Wow-Factors)
 	- [9. Technological Requirements](#9-Technological-Requirements)
-	- [10 Diagrams](#9-Diagrams)
+	- [10 Diagrams](#10-Diagrams)
 		- [10.1 Domain Model](#10.1-Domian-Model)
 		- [10.2 Use Case](#10.1-Use-Case)
 	- [11. External Service Contracts](#11.External-Service-Contracts)
@@ -228,8 +228,9 @@ The system will need to include the following design features.
 # 10. Diagrams
 
 ### 10.1 Domain Model
-![Domain_model_demo_2](https://github.com/user-attachments/assets/0545580f-0a27-4462-b837-25f883519e2d)
 
+#### Please open in a new tab for ease of viewing:
+<img width="2000" height="900" alt="DEMO_3_DM_PNG" src="https://github.com/user-attachments/assets/75e5912e-a5d6-4b2b-8aba-cc2d1182289f" />
 
 ### 10.2 Use Cases
 
