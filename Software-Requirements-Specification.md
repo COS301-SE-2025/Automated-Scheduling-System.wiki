@@ -234,11 +234,17 @@ The system will need to include the following design features.
 
 ### 10.2 Use Cases
 
-![data population use case](https://github.com/user-attachments/assets/a1cf184f-3340-4978-ba61-627f06ebbb24)
-![employee management use case](https://github.com/user-attachments/assets/19f8ca4e-f598-4a06-92ed-fa3bc93979a2)
-![system customisation use case](https://github.com/user-attachments/assets/f6462e8d-a9c3-452d-8c81-256d3c5399a7)
-![Authentication use case](https://github.com/user-attachments/assets/2de6f3d6-78da-48b0-9c5b-032d622d2368)
-![calendar events use case](https://github.com/user-attachments/assets/c8617161-fe18-4608-aa4c-6252224b4b64)
+<img width="824" height="578" alt="auth_use_case" src="https://github.com/user-attachments/assets/0e060ab3-0eb0-4181-8b83-cdb89d0a1351" />
+<img width="876" height="630" alt="calendar_events_use_case" src="https://github.com/user-attachments/assets/1f8857b0-2867-4099-a737-807d288920ec" />
+<img width="358" height="295" alt="competency_type_use_case" src="https://github.com/user-attachments/assets/fa2ef029-ca2c-4be3-b5ee-b8e71c2b12bf" />
+<img width="468" height="386" alt="competency_use_case" src="https://github.com/user-attachments/assets/ce915529-1f6e-411f-8dfb-735a54e0adf4" />
+<img width="566" height="459" alt="emploee_management_use_case" src="https://github.com/user-attachments/assets/c205906d-478a-427f-859a-f8ada39d2481" />
+<img width="532" height="537" alt="event_definitions_use_case" src="https://github.com/user-attachments/assets/b08e4b86-3b60-421a-b5de-e4a018728850" />
+<img width="610" height="672" alt="event_schedule_use_case" src="https://github.com/user-attachments/assets/e833e119-1d28-421b-ba48-9e10790d3245" />
+<img width="345" height="282" alt="job_position_use_case" src="https://github.com/user-attachments/assets/586c0d38-5be2-4a6b-823c-b916fde78cab" />
+<img width="406" height="213" alt="role_management_use_case" src="https://github.com/user-attachments/assets/40bb7228-fb0c-4ab5-a7ae-dc1b50268575" />
+<img width="652" height="818" alt="rule_builder_use_case" src="https://github.com/user-attachments/assets/8df99084-5ce9-492e-a064-8af6f532338f" />
+<img width="595" height="405" alt="theme_use_case" src="https://github.com/user-attachments/assets/e04e58cc-05c6-4f81-93a5-e1a84cd0a069" />
 
 # 11. External Service Contracts:
 
