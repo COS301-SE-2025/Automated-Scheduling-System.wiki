@@ -165,7 +165,7 @@ This method is intended for deployment on a cloud server or a different machine 
 
 2.  **Create the `docker-compose.prod.yml` file:**
     ```yml
-    cat > docker-compose.prod.yml << 'EOF'
+    cat > docker-compose.cloud.yml << 'EOF'
     services:
       app:
         image: johnakrause/scheduling-backend:latest
@@ -238,7 +238,7 @@ This method is intended for deployment on a cloud server or a different machine 
 
 4.  **Run the Project:**
     ```bash
-    docker-compose -f docker-compose.prod.yml up -d
+    docker-compose -f docker-compose.cloud.yml up -d
     ```
     This command uses the `-f` flag to specify the production-oriented compose file and starts the services in detached mode. The images will be pulled from Docker Hub.
 
