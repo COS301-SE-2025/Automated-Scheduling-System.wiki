@@ -3,6 +3,8 @@
 2. Backend (Go) standards
 3. Frontend standards
 4. Automated CI/CD
+5. Overall file/code and repository structure
+
 
 ### 🏛️ **1. Overall Project & Repository Standards**
 
