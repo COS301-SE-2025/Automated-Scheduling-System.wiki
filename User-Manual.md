@@ -1,4 +1,4 @@
-# DISCON Specialists - User Manual
+# Automated Scheduling System - User Manual
 
 Welcome to the user manual for the DISCON Specialists Automated Scheduling System. This guide will walk you through the main features and functionalities of the platform.
 
@@ -10,11 +10,21 @@ Welcome to the user manual for the DISCON Specialists Automated Scheduling Syste
 5.  [User Management](#4-user-management)
     - [Users List](#users-list)
     - [Add/Edit User Form](#addedit-user-form)
-6.  [Calendar](#5-calendar)
+6.  [Calendar](#6-calendar)
     - [Calendar Views](#calendar-views)
     - [Add New Event Form](#add-new-event-form)
     - [Event Details](#event-details)
-7.  [Events Page](#6-events-page)
+    - [Edit Event Form](#event-event-form)
+    - [Record Attendance Form](#record-attendance-form)
+7.  [Events Page](#7-events-page)
+8. [Event Definitions](#8-event-defintions)
+    - [Creating a new Event Definition](#creating-a-new-event-definition)
+    - [Editing an existing definition](#editing-an-existing-definition)
+    - [Adding an Event definition through the Calendar](#adding-an-event-definition-through-the-calendar)
+    - [Adding an Event Definition through the Events Page.](#adding-an-event-definition-through-the-events-page.)
+9. [Roles](#roles)
+10. [Creating a new Role.](#creating-a-new-rule)
+11. [Editing an Existing Role](#editing-an-existing-role)
 
 ---
 ## General Interface Elements
@@ -107,54 +117,201 @@ This modal form is used for creating a new user or editing an existing one.
 ---
 ## 5. Calendar
 
-The calendar provides a visual representation of all events. You can view it by day, week, or month.
+The calendar provides a visual representation of all events. You can view it by day, week, or month. The Calendar Page allows you to easily schedule events by clicking on a specific day or time. 
+
+##### How events link to other users.
+- Events created by a generic user will not be visible to any other generic user.
+- Generic users can only schedule events for themselves and no other user or job position.
+- Generic users can only edit/delete events that the created themselves.
+- Generic users will be able to see events they are scheduled for or are involved in.
+- HR/Admin users can see all events created by any other user.
+- HR/Admin users can create event for themselves as well as other users.
+- HR/Admin users can edit/delete event for themselves as well as other users.
 
 ### Calendar Views
 
-![Calendar-month](https://github.com/user-attachments/assets/58172ae4-ec45-4166-9721-70e55aea4f3c)
-![Calendar-week](https://github.com/user-attachments/assets/7514ccb3-b50a-457b-ab82-7d2b0443b78e)
-![Calendar-day](https://github.com/user-attachments/assets/732d8aa8-8412-485a-9f17-e1c5d65fd23b)
+#### Month View
+<img width="1400" height="717" alt="Calendar Month View" src="https://github.com/user-attachments/assets/34d26bdf-1e89-46fd-9a85-46fea6aa1829" />
 
-*   **Pink Arrow:** The **Add Event** button opens the "Add New Event" form.
-*   **Blue Arrows:** The **navigation arrows** (`<` and `>`) allow you to move to the previous or next day, week, or month, depending on the current view.
-*   **Green Arrows:** The **view toggles** (**month**, **week**, **day**) allow you to switch between the different calendar layouts.
-*   **Black Arrows:** Point to existing **events** on the calendar. Clicking an event opens the "Event Details" modal.
-*   **Pink Outlined Box:** This highlights an **empty time slot**. You can click (or drag for **week**/**day** layout) on any empty space to quickly create a new event pre-filled for that time.
+- **Red Arrows** : The `<` and `>` icons can be used to change the current week that the Calendar shows and all the events within that week.
+- **Purple Arrow** : The `Today` button can be clicked to change the current month view to the month which includes todays date.
+- **Green Arrow** : This indicates which view of the Calendar you are currently in.
+- **Red Box** : This indicates where scheduled events will be display on the month view of the Calendar.
+- **Green box** : This is the area that a user can click and drag to select the start and end times for an event they may want to schedule. This will then open the schedule event menu with those times preselected for the start and end times.
+	- Multiple days can be selecting when clicking and dragging.
+- **Purple Boxes** : These are events that span multiple days indicated by the `->` arrow icon next to the events type. To view when the event actually ends a user can click on it to view more details and see the specific start and end times for it.
+- **Blue Arrow** : The `Schedule Event` button can be clicked to open the menu that allows a user to schedule an event.
+- **Black Arrow** : The `Create New Event Types` button allows a user to create an event type from the Calendar Page using the same pop up menu as described under the `Creating a new Event Definition` section.
+
+#### Week View:
+<img width="1618" height="838" alt="Calendar Week View" src="https://github.com/user-attachments/assets/4b25b739-237c-41b8-a360-eacd79efdd04" />
+
+- **Green Arrows** : The `<` and `>` icons can be used to change the current week that the Calendar shows and all the events within that week.
+- **Purple Arrow** : The `Today` button can be clicked to change the current week view to the week which includes todays date
+- **Pink Arrow** : This indicates which view of the Calendar you are currently in.
+- **Black arrows** : These are events have been scheduled. To view more details about  the event a user can click on it. 
+- **Pink Box** : This is the area that a user can click and drag to select the start and end times for an event they may want to schedule. This will then open the schedule event menu with those times preselected for the start and end times.
+- **Blue Arrow** : The `Schedule Event` button can be clicked to open the menu that allows a user to schedule an event 
+
+#### Day view
+<img width="1610" height="676" alt="Calendar Day View" src="https://github.com/user-attachments/assets/5b762994-aa28-41bb-af9a-533d213e3437" />
+
+- **Black Arrows** : The `<` and `>` icons can be used to change the current week that the Calendar shows and all the events within that week.
+- **Purple Arrow** : The `Today` button can be clicked to change the current day view to the todays date.
+- **Blue Arrow** : The `Schedule Event` button can be clicked to open the menu that allows a user to schedule an event.
+- **Blue Arrow** : The `Create New Event Types` button allows a user to create an event type from the Calendar Page using the same pop up menu as described under the `Creating a new Event Definition` section.
+- **Green Arrow** : This indicates which view of the Calendar you are currently in.
+- **Green Box** : This indicates how events will be displayed within the day view of the Calendar. To view more details about  the event a user can click on it. 
+- **Red Box** :This is the area that a user can click and drag to select the start and end times for an event they may want to schedule. This will then open the schedule event menu, with those times preselected for the start and end times.
 
 ### Add New Event Form
 
-This form appears when you click the "Add Event" button or an empty time slot.
+This form appears when you click the `Schedule Event` button or an empty time/day slot.
 
-![Calendar add event](https://github.com/user-attachments/assets/b1b666d1-c291-41e2-b5c2-d3a6a1e6d8d2)
+<img width="765" height="687" alt="Add new event" src="https://github.com/user-attachments/assets/3bafdcaa-bca6-4159-ba11-2c49777b41c2" />
 
 *   **Red Arrows:** These point to the various fields for creating an event:
     *   **Event Title:** The name of the event.
-    *   **Event Type:** A category for the event (e.g., Meeting, Report).
-    *   **Relevant Parties:** The group or individuals involved.
-    *   **Date:** A date picker for the event.
-    *   **All-day event:** A checkbox to mark the event as lasting the entire day.
-    *   **Start Time / End Time:** Time pickers for the event's duration.
-*   **Black Arrow:** The **Cancel** button closes the form without creating the event.
-*   **Green Arrow:** The **Save Event** button creates the event and adds it to the calendar.
+    *   **Event Type:** The Event Definition (event type) for this scheduled event. 
+    *   **Employees**: HR/Admin users choose which employees should be linked to this event. Those employees that should be attending this event.
+    *   **Job Position**: HR/Admin users choose which job positions are should be linked to this event. This will automatically select all of the employees that are associated with that job position.
+    *   **Start Date & Time:** A date picker for the events start time.
+    *   **End Date & Time:** A date picker for the events end time.
+*   **Black Arrow:** A colour picker used for the events actual colour that displays on the Calendar in case users want to select custom colours for events for a better visual hierarchy.
+*   **Green Arrow:** The `Schedule Event` button creates the event and adds it to the calendar.
+*   **Purple Arrow**: The `Cancel` button can be clicked to not schedule the event and return back to the Calendar Page.
 
-### Event Details
+### Event Details Form
 
-Clicking on an existing event in the calendar will display its details in a pop-up modal.
+The event details form shows all the parts that make up a scheduled event in a nice format such that user can view all the details regarding the event.
 
-![Event details](https://github.com/user-attachments/assets/e07ec739-5eed-42b4-8118-e651a36bd71a)
+<img width="667" height="686" alt="editDetails of an event" src="https://github.com/user-attachments/assets/0aa4d84a-c402-40d2-b8d0-4ce11fa51f2e" />
 
-*   **Black Arrow:** The **Edit** button opens the event creation form with the existing details pre-filled, allowing you to make changes.
-*   **Red Arrow:** The **Delete** button will permanently remove the event from the calendar (a confirmation is usually required).
-*   **Close Button:** Closes the modal and returns you to the calendar view.
+- **Red Arrows:**
+	- **Title** : The name of the scheduled event.
+	- **Event Type** : The event definition that links to the competency this event fulfils and what the type for the scheduled event is.
+	- **Start** : The start date and time of the scheduled event.
+	- **End** : The end date and time of the scheduled event.
+	- **Location** : The place where the the actual event is taking place.
+	- **Status** : What the events status currently is. It can be `Scheduled` , `Confirmed` , `Completed` or `Cancelled`.
+	- **Created on** : The date and time that the event was created on.
+	- **Targets** : The number of employees / job positions that are related.
+	- **Employees** : Which employees are linked to the event and are set to attend it.
+	- **Positions** : Which job positions are linked to the event and are set to attend it.
+	- **Max Attendees** : The maximum number of employees that may attend the event.
+	- **Min Attendees** : The minimum number of employees that should attend the event.
+- **Black Arrow** : The `Edit` button can be clicked to view the `edit scheduled event` form
+- **Green Arrow** : The `Delete` button can be clicked to remove the event from the system and the Calendar.
+- **Blue Arrow** : The `Close` button can be clicked to close the details page and return the Calendar Page.
 
----
+
+### Edit Event Form
+
+Everything on the edit form is the exact same as the add form for scheduling an event, however the Record attendance button shows up when the edit button on the events details menu is clicked.
+
+<img width="762" height="687" alt="edit event form" src="https://github.com/user-attachments/assets/9cea4cc7-aaaa-42cb-8c57-a7d13f9ad827" />
+
+- **Black Arrow**: The record Attendance button can be clicked to open the attendance menu where employees who were linked to this event (or job positions) can be recorded as attending the event.
+
+### Record Attendance Form
+The attendance form pops up when the `Record Attendance` button is clicked. This where an Admin or HR user can record the attendance of an employee that attended an event. If a competency is linked to this scheduled event then the employees that attended it will be granted with fulfilling that competency.
+
+<img width="445" height="324" alt="Attendance Form" src="https://github.com/user-attachments/assets/a32a2d48-81e9-449c-b138-378ad4cdb06e" />
+
+- **Black Arrows** : These are the employees that were linked to this event and can be ticked off as attending this event.
+- **Red Arrow** : This indicates whether an employee already has fulfilled the competency linked to this event. 
+- **Blue Arrows** : 
+	- **Close** : The `Close` button can be clicked to return back to the `Edit Scheduled Events` menu.
+	- **Save Attendance** : The `Save Attendance` button can be clicked to formally save which employees attended the event.
+- **Green Arrow** : The `Mark all` button can be clicked to automatically mark all employees as having attended the event.
+- **Purple Arrow** : The `Clear` button can be clicked to clear all of the currently marked employees. (Mainly used if a use clicks the mark all button on accident.)
+
 ## 6. Events Page
 
-The Events page displays all company events in a card-based list format, providing a different way to view and manage scheduled activities.
+The Events page displays all company events in a card-based list format, providing a different way to view and manage scheduled activities and view events more easily all within one page. 
 
-![Events page](https://github.com/user-attachments/assets/3007c651-e6b9-4bf0-8b18-6240cc4cce94)
+All the functionalities of the events page are the same as the Calendar Page as well as the menus that pop up when the `edit`, `delete` or view `icons` are clicked.
 
-*   **Pink Arrow:** The **Add Event** button opens the "Add New Event" form.
-*   **Black Arrows:** These point to the individual **event cards**, each summarizing an event with its date, time, title, and type.
-*   **Green Arrow:** The **Edit icon** on an event card allows you to modify the details of that event.
-*   **Red Arrow:** The **Delete icon** on an event card allows you to remove that event from the system.
+<img width="1642" height="535" alt="Events Page full" src="https://github.com/user-attachments/assets/1ec946e5-47a5-440c-bf0f-296056229871" />
+
+- **Red Arrow** : The `Schedule Event` button can be clicked to access the `Schedule New event` menu where specific details about an event can be input.
+- **Black arrow** : The `Create New Event Types` button can be clicked to access the `Add New Event Definition` menu where a new event type can be created.
+- **Green Arrows**
+	- **Eye Icon** : The eye icon can be used to the event details menu to see all event details.
+	- **Pencil Icon** : The pencil icon can be used to edit the current events details and access the `Edit Scheduled Event` menu
+	- **Trashcan Icon** : The Trashcan icon can be used delete a scheduled event.
+- **Purple Box** : This section shows a scheduled event as a card with the Start Date and Start time as well as it's type and the title of the event.
+
+---
+
+# 7. Event Definitions (template events)
+The Event Definitions Page is used to create custom event types or templates that scheduled events can be based off. These definitions are linked to competencies, which allows HR or admin users to then fulfil the competencies by linking them to an event definition.
+
+Generic user also have access to the event definitions page, however they will not be able to see event definitions created by other users and will not be able to link any competencies to their personally created event definitions. 
+
+<img width="1654" height="746" alt="eventDefintionsPage" src="https://github.com/user-attachments/assets/8544ef7b-6b01-468d-ae5d-f1f7d9a02255" />
+
+ - **Red arrow** : The Add Definition button can be clicked to create a new event definition.
+ - **Orange arrow** : The filter allows the user to filter existing event definitions by their Facilitator (The person who created the definition.)
+ - **Black arrow** : The search bar allows users to search for existing event definitions by their name or description.
+ - **Green Arrows** : Each Event Definition can be edited or deleted. However if an event definition is currently being used in a scheduled event then it may not be deleted, only edited.
+
+## Creating a new Event Definition
+
+<img width="509" height="596" alt="event_def_create_Modal" src="https://github.com/user-attachments/assets/e5537b1c-438d-4ca7-923f-db5493658055" />
+
+- **Black Arrow** : Every event definition requires a name to be created and this shows up as the event type when creating a scheduled event.
+- **Red Arrow** : An optional description can be provided to provide further insight into what this definition does or links to.
+- **Green Arrow** : All event definitions require a standard duration for how long the event usually lasts or for how many days it spans.
+- **Blue Arrow** : An optional field that can specify who the event definition was facilitated by. (who created the definition.)
+- **Purple Arrow** : An optional field that allows HR/Admin users to link this custom event definition to an existing active competency such that events can be scheduled to for users or Job positions to fulfil this competency. 
+
+## Editing an existing definition
+
+<img width="514" height="596" alt="edit_event_def" src="https://github.com/user-attachments/assets/a9d4700c-42a9-49cf-ae48-e8dd488eddb6" />
+
+- When the pencil Icon is clicked on the `Event Definitions` Page this is the menu that will pop up. It loads with the currently saved details of the event definition, which can all then be edited and saved using the `Save Defintion` button. 
+
+## Adding an Event definition through the Calendar
+
+<img width="1596" height="293" alt="Calendar linking to event types" src="https://github.com/user-attachments/assets/bc90926c-c32a-4747-beca-d577a547807f" />
+
+- **Black Arrow** : The `Create New Event Types` button allows a user to create an event type from the Calendar Page using the same pop up menu as described under the `Creating a new Event Definition` section.
+
+## Adding an Event Definition through the Events Page.
+
+<img width="1613" height="283" alt="events Page linking to event types" src="https://github.com/user-attachments/assets/437567c0-5b93-43c6-bcf3-8e7c6a5cf63e" />
+
+
+- **Black Arrow** : The `Create New Event Types` button allows a user to create an event type from the Events Page using the same pop up menu as described under the `Creating a new Event Definition` section.
+
+# 8. Roles
+Roles are only accessible to admin users. The roles page provides the admin user with a visual representation of what permissions different roles are linked to. The admin user is then able to edit existing permissions for existing roles, or create a new role for the system.
+
+The permission section is what pages or services a role has access to within the system such as competencies or events.
+
+All Roles or future roles created within the system have access to the base requirements of the system. That being: `The Dashboard`, `Calendar` , `Events` and `Event Definitions` .
+
+<img width="1665" height="668" alt="Roles" src="https://github.com/user-attachments/assets/ebe7e6a4-ebe3-4c21-a16b-ff0ac45c829c" />
+
+- **Black Arrow** : The `New Role` button can be clicked to bring up the pop up menu for creating a new role and assigning permissions to that role.
+- **Red Arrow** : Admin users are able to search for existing roles based on their names or descriptions.
+- **Green Box** : The permissions section of the table indicates what each role has access to within the system. 
+- **Purple Arrow** : All details regarding a role such as the permissions assigned to it can be edited by clicking on the pencil icon.
+
+## Creating a new Role.
+
+<img width="573" height="540" alt="Adding a new Role" src="https://github.com/user-attachments/assets/18a462ee-9132-41da-a86d-f09f793e3c00" />
+
+- **Black Arrow** : All Roles require a name such that they can be referenced throughout the system.
+- **Red Arrow** : An optional description can be provided to provide further insight into what this Role does or who it links to.
+- **Purple Arrow** : These are the default permissions that every role within the system has access to.
+- **Green Box** : These are the customisable permissions that are optional for a new role. These may or may not be assigned by an admin user to the Role they are creating.
+
+## Editing an Existing Role
+
+<img width="574" height="544" alt="Edit_existing_Role" src="https://github.com/user-attachments/assets/ac98dfd7-781b-495d-8650-33b47822bd74" />
+
+
+- When the pencil Icon is clicked on the `Roles` Page this is the menu that will pop up. It loads with the currently saved name, description and assigned permissions of the Role. These details can then all then be edited and saved using the `Save Changes` button. 
+
