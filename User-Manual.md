@@ -321,60 +321,60 @@ All Roles or future roles created within the system have access to the base requ
 
 <img width="918" height="469" alt="Screenshot 2025-08-20 094842" src="https://github.com/user-attachments/assets/aba9de18-7585-45a8-9fd6-d3959858e169" />
 
-**Black arrows:** These dropdowns allow searching by **name** or **description** and filtering by  **Type** (e.g., Skill or Certification) or **status** (Active or inactive).
-**Red arrow**: Popup to edit user, available on each users row.
-**Yellow arrow**: **Deactivates** or **reactivates** the competency, depending on the current **Status**.
-**Pink arrow**: Allows a competency to be linked as a **prerequisite** to the selected competency through a popup.
-**Grey arrow:** Allows a **job** to be linked to a competency through a popup.
-**Green arrow**: A popup to allow the **management** and **creation** of job positions.
-**Blue arrow**: A popup to allow the **management** and **creation** of competency types.
-**Purple arrow**: A popup that allow a **new competency** to be added.
-**Brown arrow**: A **help bar** that will display on hover to give information about the page.
+- **Black arrows:** These dropdowns allow searching by **name** or **description** and filtering by  **Type** (e.g., Skill or Certification) or **status** (Active or inactive).
+- **Red arrow**: Popup to edit user, available on each users row.
+- **Yellow arrow**: **Deactivates** or **reactivates** the competency, depending on the current **Status**.
+- **Pink arrow**: Allows a competency to be linked as a **prerequisite** to the selected competency through a popup.
+- **Grey arrow:** Allows a **job** to be linked to a competency through a popup.
+- **Green arrow**: A popup to allow the **management** and **creation** of job positions.
+- **Blue arrow**: A popup to allow the **management** and **creation** of competency types.
+- **Purple arrow**: A popup that allow a **new competency** to be added.
+- **Brown arrow**: A **help bar** that will display on hover to give information about the page.
 
 ## Edit competency 
 <img width="795" height="732" alt="Edit_competency" src="https://github.com/user-attachments/assets/257b18a1-eb9a-4555-b2a8-0f98e3dece99" />
 
-**Red arrows:** Primary **input** for the user, allowing them to alter existing values relating to the competency.
-**Blue arrow**: **Cancel** the operation to leave the competency as is.
-**Green arrow**: **Save changes** made to the competency.
+- **Red arrows:** Primary **input** for the user, allowing them to alter existing values relating to the competency.
+- **Blue arrow**: **Cancel** the operation to leave the competency as is.
+- **Green arrow**: **Save changes** made to the competency.
 
 ## Prerequisites popup
 <img width="532" height="339" alt="Screenshot 2025-08-20 095043" src="https://github.com/user-attachments/assets/41b6b94f-6b3c-4257-bde4-e721759db69b" />
 
-**Red arrow**s: Allows **selection of competencies** as prerequisites and to be added to the prerequisites of this competency.
-**Green arrow**: Competency that has already been **selected as a prerequisite**.
-**Purple arrow**: **Remove competency** as a prerequisite.
+- **Red arrow**s: Allows **selection of competencies** as prerequisites and to be added to the prerequisites of this competency.
+- **Green arrow**: Competency that has already been **selected as a prerequisite**.
+- **Purple arrow**: **Remove competency** as a prerequisite.
 
 
 <img width="416" height="353" alt="Screenshot 2025-08-20 095155" src="https://github.com/user-attachments/assets/8c4c00f5-7c87-4ea3-adab-f00613bfdd50" />
 
-**Black arrow**: **dropdown** showing the competencies that can be **selected** as a prerequisite.
+- **Black arrow**: **dropdown** showing the competencies that can be **selected** as a prerequisite.
 
 ## Job link
 <img width="848" height="234" alt="Screenshot 2025-08-20 095313" src="https://github.com/user-attachments/assets/9bf4d33f-8409-4f7d-a17d-2e61af360fde" />
 
-**Black arrow**: **dropdown** to **select** a job to link to this competency.
-**Red arrows**: Jobs **already linked** to this competency.
-**Green arrow**: **Remove** job link from competency. 
+- **Black arrow**: **dropdown** to **select** a job to link to this competency.
+- **Red arrows**: Jobs **already linked** to this competency.
+- **Green arrow**: **Remove** job link from competency. 
 
 ## Manage job positions
 <img width="596" height="392" alt="Screenshot 2025-08-20 095650" src="https://github.com/user-attachments/assets/57bea241-078f-46b2-821e-cbb524ad65fe" />
 
-**Red arrows**: Primary user input including **Position Matrix Code, Job Title and Description of job**.
-**Green arrow**: Add the new position as a job.
-**Blue arrow**: Existing job positions.
+- **Red arrows**: Primary user input including **Position Matrix Code, Job Title and Description of job**.
+- **Green arrow**: Add the new position as a job.
+- **Blue arrow**: Existing job positions.
 
 ## Manage competency types
 <img width="871" height="537" alt="Screenshot 2025-08-20 103122" src="https://github.com/user-attachments/assets/775a8cb2-336c-41ad-8d64-753b2f306ef7" />
 
-**Red arrows**: Primary user input including the **name of the type** and the **description**.
-**Green arrow**: Add type to competency types.
-**Blue arrow**: Types already added as competency types.
+- **Red arrows**: Primary user input including the **name of the type** and the **description**.
+- **Green arrow**: Add type to competency types.
+- **Blue arrow**: Types already added as competency types.
 
 ## Add new competency
 
 <img width="898" height="800" alt="Screenshot 2025-08-20 103151" src="https://github.com/user-attachments/assets/ff32f70f-d033-4b33-820b-88988254f313" />
 
-**Red arrows**: Primary user input including **competency name, description, competency type, expiry period in months and status**.
-**Green arrow**: Button to save new competency.
-**Blue arrow**: Button to cancel the operation, i.e. no new competency will be added.
+- **Red arrows**: Primary user input including **competency name, description, competency type, expiry period in months and status**.
+- **Green arrow**: Button to save new competency.
+- **Blue arrow**: Button to cancel the operation, i.e. no new competency will be added.
