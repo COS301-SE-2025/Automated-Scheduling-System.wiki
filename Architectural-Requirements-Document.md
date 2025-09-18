@@ -153,9 +153,7 @@ The following quality attributes (non-functional requirements) are prioritized t
 
 ### 4.1 Architectural Diagram
 
-### Please open in a new tab for ease of viewing.
-
-<img width="4500" height="2000" alt="Architecture_diagram_Final_V2" src="https://github.com/user-attachments/assets/bc5458bb-b01a-4085-a203-5440db6141b2" />
+<img width="978" height="1011" alt="Architecture_diagram_updated" src="https://github.com/user-attachments/assets/d0cd7f43-4a88-4e92-a890-4636b6c3a773" />
 
 ### 4.2 Architectural Patterns
 
