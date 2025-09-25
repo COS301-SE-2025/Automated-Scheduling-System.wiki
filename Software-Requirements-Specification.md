@@ -31,19 +31,18 @@ This document will outline the requirements of the **Automated Scheduling System
 
 
 ### 2.1 Purpose:
-Our system's main goal will be to automate the process of creating events, scheduling them and informing the relevant parties of the newly scheduled event. Along with providing the company with a custom rule builder for all business relate rules, allowing HR teams to ensure company compliance and improve event attendance.  
-
+Our system's main goal will be to automate the process of creating events, scheduling them and informing the relevant employees / job positions of the newly scheduled event. Along with providing the company with a custom rule builder for all business relate rules, allowing HR teams to ensure company compliance and improve event attendance.  
 
 ### 2.2 Project Scope
-The system itself allows for a company to register with Discon and place their employee data with the Automated Scheduling System.HR is able to create their own rules that determine schedules through a custom DSL that will be complex in it's underlying implementation but simple to use and understand in the frontend. After the business rules have been created, the system will suggest events to the HR team that they can then approve for scheduling. The system automatically notifies all the relevant parties and adds this event to a calendar. By storing rules externally in a database, our system is able to automatically schedule these events with minimal human involvement. It generates reports and keeps historical records, which are vital for audits and provide valuable insights into operations. This ultimately ensures long-term compliance and a safer workforce.
+The system itself allows for a company to register with Discon and place their employee data with the Automated Scheduling System. HR is able to create their own rules that determine schedules through a custom rule system that will be complex in it's underlying implementation but simple to use and understand in the frontend. The system automatically notifies all the relevant parties and adds this event to a calendar. By storing rules externally in a database, our system is able to automatically schedule these events with minimal human involvement. It generates reports and keeps historical records, which are vital for audits and provide valuable insights into operations. This ultimately ensures long-term compliance and a safer workforce.
 
 ### 2.3 Objectives
 Our primary objective is to deliver a **user-friendly system** that simplifies scheduling for HR teams. The system is designed to be **generic enough for broad application**, initially focusing on the mining sector but with the flexibility to be adapted to any organization or company. A core objective is to ensure that **no manual code alterations are needed** to modify the system's scheduling rules.
 
-
 ### 2.4 References
 - Minutes taken in meetings for our capstone group
 - Minutes taken during meetings with our client/mentor and AL.
+- The demo we had with Discon Specialists at the start of September.
 - Automated Scheduling Capstone project proposal.
 - McGraw Hill SOFTWARE ENGINEERING 2nd Edition by David C. Kung
 
@@ -53,27 +52,30 @@ Our primary objective is to deliver a **user-friendly system** that simplifies s
 3.  As a: **Generic user** I want to: **Log in or register**  So that I can: **have access to the system.**
 4.  As an: **Admin** I want to: **Get employee data from another companies database** So that I can: **have access to their data and populate the systems databases.**
 5. As a: **Generic user** I want to: **view my calendar** So that I can: **see upcoming scheduled events.**
-6. As a: **Generic user** I want to: **log in or register using my sage account**  So that I can: **use the same credentials on multiple platforms.**
-7. As a: **Generic user** I want to: **navigate the website** So that I can: **interact with different pages.**
-8. As an: **Employee** I want to: **receive notifications via email or SMS** So that I can: **be notified when an event has been scheduled involving me.**
-9. As an: **Admin** I want to: **be able to add events to the calendar** So that I can: **have 1 or more events happening within the business.**   
-10. As an: **Admin** I want to: **be able to remove events from the calendar** So that I can: **delete an event that may no longer be feasible for the business.**
-11. As an: **Admin** I want to: **be able to edit events on the calendar** So that I can: **alter the details regarding an event if this is necessary.**
-12. As an: **Generic user** I want to: **be able to view the landing page** So that I can: **see what capabilities the system has to offer.**
-13. As a: **Generic user** I want to: **be able to see the help menu** So that I can: **see if there is any guide on how to use the system or if I can resolve my current issue using the help menu.**
-14. As a: **Generic user** I want to: **be able to receive a reset password link**  So that I can : **reset my password if I forget my current one.**
-15. As a: **Admin** I want to: **use the dashboard to see statistics throughout the system or reports** So that I can : **gauge how well the business is doing and if everyone is complying to the business rules.**
-16. As a: **Generic User** I want to: **use the dashboard to see general functionalities of the system** So that I can : **get a better overview of the entire system.**
-17. As an: **Admin or HR user**  I want to: **have a way to structure or store rules** So that: **the UI can load and save new rules.**
-18. As an: **Admin or HR user**  I want to: **have a way to create new rules for the system** So that: **new events can be automatically scheduled based on these rules.**
-19. As a: **Generic user** I want to : **See all my events laid out on a single page** so that I can : **see all my on events on a single page in a visually pleasing way.**
-20. As an: **Admin or HR user**  I want to: **be able to edit or delete scheduled events** So that: **I can remove unwanted events or edit the existing details regarding an event.
-21. As an: **Admin or HR user**  I want to: **be able to create custom event definitions** So that: **I can schedule actual events with custom event types.**
-22. As an: **Admin or HR user**  I want to: **be able to create new or custom competencies** So that: **I can add new tasks/jobs that other employees need to complete.**
-23. As an: **Admin or HR user**  I want to: **be able to edit or delete custom competencies** So that: **I can remove ones that have been completed or change the details of existing ones.**
-24. As a: **Generic User** I want to: **use the mobile version of the system** So that I can : **view my events and schedules without having to log on to my computer.**
-25. As a: **Generic User** I want to: **view the landing page of the app** So that I can : **see what the app has to offer and get an understanding of the overall system.**
-
+6. As a: **Generic user** I want to: **navigate the website** So that I can: **interact with different pages.**
+7. As an: **Employee** I want to: **receive notifications via email or SMS** So that I can: **be notified when an event has been scheduled involving me.**
+8. As an: **Admin** I want to: **be able to add events to the calendar** So that I can: **have 1 or more events happening within the business.**   
+9. As an: **Admin** I want to: **be able to remove events from the calendar** So that I can: **delete an event that may no longer be feasible for the business.**
+10. As an: **Admin** I want to: **be able to edit events on the calendar** So that I can: **alter the details regarding an event if this is necessary.**
+11. As an: **Generic user** I want to: **be able to view the landing page** So that I can: **see what capabilities the system has to offer.**
+12. As a: **Generic user** I want to: **be able to see the help menu** So that I can: **see if there is any guide on how to use the system or if I can resolve my current issue using the help menu.**
+13. As a: **Generic user** I want to: **be able to receive a reset password link**  So that I can : **reset my password if I forget my current one.**
+14. As a: **Admin** I want to: **use the dashboard to see statistics throughout the system or reports** So that I can : **gauge how well the business is doing and if everyone is complying to the business rules.**
+15. As a: **Generic User** I want to: **use the dashboard to see general functionalities of the system** So that I can : **get a better overview of the entire system.**
+16. As an: **Admin or HR user**  I want to: **have a way to structure or store rules** So that: **the UI can load and save new rules.**
+17. As an: **Admin or HR user**  I want to: **have a way to create new rules for the system** So that: **new events can be automatically scheduled based on these rules.**
+18. As a: **Generic user** I want to : **See all my events laid out on a single page** so that I can : **see all my on events on a single page in a visually pleasing way.**
+19. As an: **Admin or HR user**  I want to: **be able to edit or delete scheduled events** So that: **I can remove unwanted events or edit the existing details regarding an event.
+20. As an: **Admin or HR user**  I want to: **be able to create custom event definitions** So that: **I can schedule actual events with custom event types.**
+21. As an: **Admin or HR user**  I want to: **be able to create new or custom competencies** So that: **I can add new tasks/jobs that other employees need to complete.**
+22. As an: **Admin or HR user**  I want to: **be able to edit or delete custom competencies** So that: **I can remove ones that have been completed or change the details of existing ones.**
+23. As a: **Generic User** I want to: **use the mobile version of the system** So that I can : **view my events and schedules without having to log on to my computer.**
+24. As a: **Generic User** I want to: **view the landing page of the app** So that I can : **see what the app has to offer and get an understanding of the overall system.**
+25. As a: **User** I want to: **view the profile page** So that I can : **see which competencies I have completed and which competencies I am still required to complete.**
+26. As a: **User** I want to: **view the visualisation tab on the profile page** So that I can : **see which competencies I have completed and which competencies I am still required to complete in the form of graphs and tables.**
+27. As a: **Admin User** I want to: **view the compliance dashboard** So that I can : **see how compliant each job position is within my company in the form of graphs, charts, pdfs, csv files and the overall company compliance.**
+28. As a: **Admin/HR User** I want to: **be able to assign employees to job positions** So that : **employees can become group together by their jobs.**
+29. As a: **Admin/HR User** I want to: **be able to assign competencies to employees** So that : **employees can see what they need to complete or be competent at within the company.**
 
 # 4. User Characteristics 
 1. HR user 
@@ -169,10 +171,12 @@ Our primary objective is to deliver a **user-friendly system** that simplifies s
 	- R13.1 Admin users should be able to view the competencies within the system on this page.
 	- R13.2 Admin users should be able create new competencies for other employees.
 		- R13.2.1 Admin users should be able create new types for the competencies, such as skill, licence or certifications.
-	- R13.3 Admin users should be able to search or filter competencies by their types, names, status or description.
-	- R13.4 Admin users should be able to link a competency to a job position
-		- R 13.4.1 Admin users should be able to edit or delete competency and job links.
-	- R13.5 Admin users should be to link a competency to a link a competency to a specific employee.
+		- R13.2.2 Admin users should be able edit/delete competency types.
+	- R13.3 Admin users should be able edit/delete existing competencies.
+	- R13.4 Admin users should be able to search or filter competencies by their types, names, status or description.
+	- R13.5 Admin users should be able to link a competency to a job position
+		- R 13.5.1 Admin users should be able to edit or delete competency and job links.
+	- R13.6 Admin users should be to link a competency to a link a competency to a specific employee.
 - R14 Competency/Job Matrix Management
 	- R14.1 Admins should be able to view and manage job matrices, mapping competencies to roles.
 	- R14.2 The system should allow linking competencies to specific job roles for scheduling and reporting.
@@ -185,7 +189,22 @@ Our primary objective is to deliver a **user-friendly system** that simplifies s
 	- R16.1 All users should be able to view their events.
 	- R16.2 All users should be able to view their calendar.
 	- R16.3 All users should be able to receive SMSs.
-	- R16.4 All users should be able to 
+	- R16.4 All users should be able to view a login page on the mobile app.
+	- R16.5 All users should be able to register using the mobile app.
+	- R16.6 Admin users should be able to view all company events using the mobile app.
+		- R16.6.1 Generic users should only be able to view all company events they have been scheduled for or events they have created themselves.
+- R17 User Profile Page
+	- R17.1 Users should be able to view their own profile page.
+	- R17.2 The profile page should display the user's completed and pending competencies.
+		- R17.3 The profile page should include graphical and tabular representations of competency status.
+- R18 Competency Dashboard
+	- R18.1 Admin users should be able view how compliant each job position with their company is.
+	- R18.2 Admin users should be able view how many active competencies there are within their company.
+	- R18.3 Admin users should be able view the total required competencies with their company.
+	- R18.4 Admin users should be able view the total completed competencies with their company.
+	- R18.5 Admin users should be able view the overall percentage compliance of their company.
+	- R18.6 Admin users should be able view how many users have completed each competency.
+	- R18.7 Admin users should be able view compliance trends over the last 12 months.
 
 # 6. Core Requirements
 The system will need to implement the following functionalities
@@ -202,15 +221,15 @@ The system will need to include the following design features.
 
 1. User-Friendly Interface – The system should provide an intuitive, simple interface for HR teams and employees, with minimal technical knowledge required to use it effectively. 
 2. Built-In Calendar – Include a visual calendar for HR teams to view scheduled training and compliance checks, ensuring easy management of appointments. 
-3. Issue Resolution in-App – If a scheduling conflict or issue arises, HR staff should be able to resolve it directly within the app without requiring external intervention. 
-4. Visual Calendar Integration – Ensure Outlook/Google Calendar integration provides a visual view of scheduled appointments, but allow HR staff to resolve any conflicts directly in the system.
 
 # 8. Wow Factor 
 - Based on the proposed wow factors listed by DISCON Specialists, we have opted to create a mobile application for employees where they will be able to:
 	- View schedules
 	- Receive notifications
 	- Confirm their attendance
-- To create the mobile application we have chosen to use React Native such that it is deployable to both android and IOS.       
+- To create the mobile application we have chosen to use React Native such that it is deployable to both android and IOS.     
+- A visualisation system that allows users to view the required vs. completed competencies.
+	- Something that allows admins to view overall company compliance and be able to see how compliant a company is through the user of graphs and pie charts.
 
  <h1 >9. Technological  Requirements</h1>
 <div >
@@ -234,17 +253,11 @@ The system will need to include the following design features.
 
 ### 10.2 Use Cases
 
-<img width="824" height="578" alt="auth_use_case" src="https://github.com/user-attachments/assets/0e060ab3-0eb0-4181-8b83-cdb89d0a1351" />
-<img width="876" height="630" alt="calendar_events_use_case" src="https://github.com/user-attachments/assets/1f8857b0-2867-4099-a737-807d288920ec" />
-<img width="358" height="295" alt="competency_type_use_case" src="https://github.com/user-attachments/assets/fa2ef029-ca2c-4be3-b5ee-b8e71c2b12bf" />
-<img width="468" height="386" alt="competency_use_case" src="https://github.com/user-attachments/assets/ce915529-1f6e-411f-8dfb-735a54e0adf4" />
-<img width="566" height="459" alt="emploee_management_use_case" src="https://github.com/user-attachments/assets/c205906d-478a-427f-859a-f8ada39d2481" />
-<img width="532" height="537" alt="event_definitions_use_case" src="https://github.com/user-attachments/assets/b08e4b86-3b60-421a-b5de-e4a018728850" />
-<img width="610" height="672" alt="event_schedule_use_case" src="https://github.com/user-attachments/assets/e833e119-1d28-421b-ba48-9e10790d3245" />
-<img width="345" height="282" alt="job_position_use_case" src="https://github.com/user-attachments/assets/586c0d38-5be2-4a6b-823c-b916fde78cab" />
-<img width="406" height="213" alt="role_management_use_case" src="https://github.com/user-attachments/assets/40bb7228-fb0c-4ab5-a7ae-dc1b50268575" />
-<img width="652" height="818" alt="rule_builder_use_case" src="https://github.com/user-attachments/assets/8df99084-5ce9-492e-a064-8af6f532338f" />
-<img width="595" height="405" alt="theme_use_case" src="https://github.com/user-attachments/assets/e04e58cc-05c6-4f81-93a5-e1a84cd0a069" />
+![data population use case](https://github.com/user-attachments/assets/a1cf184f-3340-4978-ba61-627f06ebbb24)
+![employee management use case](https://github.com/user-attachments/assets/19f8ca4e-f598-4a06-92ed-fa3bc93979a2)
+![system customisation use case](https://github.com/user-attachments/assets/f6462e8d-a9c3-452d-8c81-256d3c5399a7)
+![Authentication use case](https://github.com/user-attachments/assets/2de6f3d6-78da-48b0-9c5b-032d622d2368)
+![calendar events use case](https://github.com/user-attachments/assets/c8617161-fe18-4608-aa4c-6252224b4b64)
 
 # 11. External Service Contracts:
 
