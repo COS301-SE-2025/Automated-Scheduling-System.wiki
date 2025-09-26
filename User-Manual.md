@@ -23,8 +23,8 @@ Welcome to the user manual for the DISCON Specialists Automated Scheduling Syste
     - [Adding an Event definition through the Calendar](#adding-an-event-definition-through-the-calendar)
     - [Adding an Event Definition through the Events Page.](#adding-an-event-definition-through-the-events-page.)
 9. [Roles](#roles)
-10. [Creating a new Role.](#creating-a-new-rule)
-11. [Editing an Existing Role](#editing-an-existing-role)
+    - [Creating a new Role.](#creating-a-new-rule)
+    - [Editing an Existing Role](#editing-an-existing-role)
 
 ---
 ## General Interface Elements
@@ -378,3 +378,6 @@ All Roles or future roles created within the system have access to the base requ
 - **Red arrows**: Primary user input including **competency name, description, competency type, expiry period in months and status**.
 - **Green arrow**: Button to save new competency.
 - **Blue arrow**: Button to cancel the operation, i.e. no new competency will be added.
+
+
+
