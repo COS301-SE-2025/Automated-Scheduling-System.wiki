@@ -84,3 +84,18 @@
 	10. Upload coverage to Codecov: `codecov/codecov-action@v4` (uploads `coverage.out` by default).
 
 ## 4. Quality Requirement Tests
+
+### Performance testing:
+- For the performance testing of our system we have chosen to use `Jmeter` to simulate different loads on our system to test if concurrent usage from multiple users causes any major failures or slow speeds. `Jmeter` allows us to efficiently look at stress testing, and is a great performance measurement for our API.
+#### Thread Groups:
+- This is the main feature of JMeter's performance testing setup. A thread group represents a number of users (or threads) that are going to simulate requests to the application.
+	- In our current setup, we use 10 threads, simulating 10 users interacting with the application concurrently.
+	- The ramp-up period is set to 1 minute , meaning the 10 users will start their requests within a 1 minute interval.    
+	- Test duration is set to 60 seconds, meaning the 10 concurrent users will navigate the application in their own way for 60 seconds.
+
+#### Integration into our CI/CD workflow:
+- The Jmeter performance testing has been integrated into our GitHub Action workflow, such that after a build has completed, performance testing can be performed on the latest code changes to ensure that the code is efficient and reliable for scaling as well as performance.
+
+#### Endpoints/Services being called within the system during the testing:
+- Logging in
+- Return a list of the current rules within the system.
