@@ -1,3 +1,5 @@
+Of course. Here is the updated user manual with the new "Rules Engine" section added. The Table of Contents has been updated, and the new section has been placed logically at the end of the document.
+
 # Automated Scheduling System - User Manual
 
 Welcome to the user manual for the DISCON Specialists Automated Scheduling System. This guide will walk you through the main features and functionalities of the platform.
@@ -33,6 +35,12 @@ Welcome to the user manual for the DISCON Specialists Automated Scheduling Syste
     - [Manage Job Positions](#manage-job-positions)
     - [Manage Competency Types](#manage-competency-types)
     - [Add New Competency](#add-new-competency)
+11. [Rules Engine](#10-rules-engine)
+    - [The Canvas and Toolbox](#the-canvas-and-toolbox)
+    - [The Rule Block](#the-rule-block)
+    - [The Trigger Block](#the-trigger-block)
+    - [The Conditions Block](#the-conditions-block)
+    - [The Actions Block](#the-actions-block)
 
 ---
 ## General Interface Elements
@@ -78,6 +86,8 @@ If you forget your password, you can reset it from the login page. This is the p
 1.  Click the **Forgot your password?** link (indicated by the Blue Arrow on the login page).
 2.  You will be directed to enter your account's email address and will receive a message with a link to reset your password.
 3.  After clicking the link in your email, you will be taken to the "Reset your password" page.
+
+
 
 *   **Red Arrows:** Enter your new password in the "Password" field and then enter it again in the "Confirm Password" field to verify.
 *   **Green Arrow:** Click the **Reset Password** button to save your new password. You can now log in using your updated credentials.
@@ -386,3 +396,74 @@ All Roles or future roles created within the system have access to the base requ
 - **Red arrows**: Primary user input including **competency name, description, competency type, expiry period in months and status**.
 - **Green arrow**: Button to save new competency.
 - **Blue arrow**: Button to cancel the operation, i.e. no new competency will be added.
+
+---
+
+## 10. Rules Engine
+
+The Rules Engine allows you to create automated workflows. A rule is composed of a **Trigger**, optional **Conditions**, and one or more **Actions**. When the trigger event occurs, the system checks the conditions, and if they are met, it performs the specified actions.
+
+**Canvas Controls:**
+*   Use the **scroll wheel** on your mouse to zoom in and out.
+*   **Click and drag** on an empty part of the canvas to pan and move your view.
+
+### The Canvas and Toolbox
+
+The Rules Engine uses a visual, drag-and-drop interface. You build rules by adding blocks from the Toolbox at the top of the screen onto the canvas and connecting them.
+
+<img width="1402" height="762" alt="drag and drop all blocks" src="https://github.com/user-attachments/assets/62fa0376-50aa-4a75-8b42-d7db1d04b100" />
+
+*   **Toolbox:** The area at the top contains the four types of blocks you can use:
+    *   **Rule Block (Blue Arrow):** The core block that you name and connect everything to.
+    *   **Trigger Block (Orange Arrow):** Defines what event starts the rule.
+    *   **Conditions Block (Green Arrow):** Defines the criteria that must be met for the action to occur.
+    *   **Actions Block (Pink Arrow):** Defines what the system does when the rule runs successfully.
+*   **Canvas:** The dotted grid area where you build and connect your rule blocks.
+
+### The Rule Block
+
+The Rule Block is the central component of any automation. Every other block must connect to it.
+
+<img width="1401" height="760" alt="Linking and deleting nodes" src="https://github.com/user-attachments/assets/87468fca-ef16-458f-8949-aa79f6347507" />
+
+<img width="1402" height="762" alt="renaming rule" src="https://github.com/user-attachments/assets/a66abc5a-0a3c-447c-97ae-1120b02bdfbe" />
+
+*   **Black Arrow:** To connect blocks, click and drag from the small circle on the edge of one block to the circle on another.
+*   **Red Arrow (center):** Click inside the Rule Block to give your rule a descriptive name.
+*   **Red Arrows (corners):** Each block has a **trashcan icon** in its top-right corner. Click this to delete the block from your canvas.
+
+### The Trigger Block
+
+The Trigger Block specifies the event that will initiate the rule. A rule will only run when its specific trigger event happens in the system.
+
+<img width="1407" height="762" alt="selecting trigger type" src="https://github.com/user-attachments/assets/3a210ad8-f0a2-4505-9982-03e0ff0d9ea4" />
+
+*   **Green Arrow:** Select the **Trigger type** from this dropdown menu. This defines the category of event to listen for, such as a `Job Position` being created or a `Scheduled Event` being updated.
+*   The **Parameters** section below the trigger type allows you to specify the exact operation, such as `create`, `update`, or `delete`.
+
+
+*This is an example of the available trigger types you can select.*
+
+<img width="490" height="440" alt="selecting trigger types" src="https://github.com/user-attachments/assets/d97919fe-f299-44bf-a71f-59065201403e" />
+
+### The Conditions Block
+
+The Conditions Block allows you to add logic to your rule. Actions will only be performed if the conditions you set here are true. This block is optional; if no conditions are set, the actions will run every time the trigger event occurs.
+
+<img width="591" height="295" alt="Condition block" src="https://github.com/user-attachments/assets/10fdef36-c704-467f-8d6c-87c7fcfb98eb" />
+
+*   **Pink Arrow:** The attribute dropdown. Select the data field you want to check (e.g., `competency.IsActive`).
+*   **Green Arrow:** The operator dropdown. Choose the comparison you want to make (e.g., `isTrue`, `is equal to`, `contains`).
+*   **Purple Arrow:** The value field. Enter the value you want to compare the attribute against.
+*   **Red Arrow:** Click the **`+`** icon to add another condition line.
+*   **Blue Arrow:** Click the **`x`** icon to remove a specific condition line.
+
+### The Actions Block
+
+The Actions Block defines what the system should do when the trigger fires and all conditions are met. You can add multiple actions to a single rule.
+
+<img width="690" height="402" alt="Actions" src="https://github.com/user-attachments/assets/24619aad-537d-432f-a86c-fdd8d13f83f5" />
+
+*   **Green Arrow:** Select the **Type** of action to perform, such as `Send Notification`.
+*   **Blue Arrow:** Fill in the **Parameters** for the selected action. For a notification, this would include recipients, subject, and the message body.
+*   **Red Arrow:** Click the **`+`** icon to add another action to the block. This allows the rule to perform multiple tasks at once.
