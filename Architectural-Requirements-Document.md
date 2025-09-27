@@ -511,9 +511,9 @@ To ensure a consistent, responsive, and maintainable UI for our scheduling syste
 
 #### 💻 Frontend:
 
-| Frontend Framework | Frontend Mobile Framework | Frontend Language | CSS Framework |
-| ------------------ | ------------------------- | ----------------- | ------------- |
-| REACT              | REACT Native              | Typescript        | Tailwind      |
+| Frontend Framework | Frontend Language | CSS Framework |
+| ------------------ | ----------------- | ------------- |
+| REACT              | Typescript        | Tailwind      |
 #### 📟 Backend:
 
 | Backend language |
@@ -525,3 +525,7 @@ To ensure a consistent, responsive, and maintainable UI for our scheduling syste
 | ---------- |
 | PostgreSql |
 
+#### 💻 Mobile:
+| Mobile Framework | Mobile Framework 2 | Mobile Language |
+| ---------------- | ------------------ | --------------- |
+| REACT Native     | Expo               | Typescript      |
