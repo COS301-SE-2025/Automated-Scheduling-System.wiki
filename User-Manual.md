@@ -467,3 +467,155 @@ The Actions Block defines what the system should do when the trigger fires and a
 *   **Green Arrow:** Select the **Type** of action to perform, such as `Send Notification`.
 *   **Blue Arrow:** Fill in the **Parameters** for the selected action. For a notification, this would include recipients, subject, and the message body.
 *   **Red Arrow:** Click the **`+`** icon to add another action to the block. This allows the rule to perform multiple tasks at once.
+
+
+### The Dashboard
+
+The Dashboard is the first screen you see after logging in. It serves as your main hub, providing a quick overview of your upcoming activities and shortcuts to the most important sections of the application.
+![IMG-20250928-WA0004](https://github.com/user-attachments/assets/aaf4678d-c9a3-4ebb-b679-005ed95e6972)
+
+- **Blue Arrow (Top):** The **Your Upcoming Events** section lists the events you are scheduled to attend in the near future.
+    
+- **Blue Arrow (Upper Middle):** The **View Full Calendar** button is a shortcut that navigates you directly to the interactive event calendar.
+    
+- **Blue Arrow (Lower Middle):** The **Event Definitions** button takes you to the section where you can create and manage reusable event templates.
+    
+- **Blue Arrow (Bottom):** The **Profile** button navigates to your personal profile page, where you can review your details and competencies.
+    
+- **Red Arrows:** This is the main **Navigation Bar**. Use these icons to switch between the Dashboard, Calendar, Events list, All Types (Event Definitions), and your Profile.
+    
+
+---
+
+### The Calendar
+
+The Calendar provides a visual, monthly overview of all company events. From here, you can navigate through different months and initiate the event scheduling process.
+![IMG-20250928-WA0002](https://github.com/user-attachments/assets/835c2577-18e8-4641-a4cf-c3b238c7b656)
+
+- **Red Arrows:** The **Create Event Types** button navigates to the Event Definition screen. The **Schedule Event** button opens a form to add a new event to the calendar.
+    
+- **Purple Arrows:** The **Prev**, **Today**, and **Next** buttons allow you to navigate between different months in the calendar view.
+    
+- **Green Arrow:** This represents a **Scheduled Event** on the calendar. Tapping on an event will show you its details.
+    
+
+---
+
+### Scheduling an Event
+
+This screen appears when you tap "Schedule Event." It allows you to fill in all the necessary details to place a new event on the company calendar, based on a pre-existing Event Type.
+![IMG-20250928-WA0001](https://github.com/user-attachments/assets/f45c6fec-3302-495f-aa3b-f47d0da65a67)
+
+- **Blue Arrow (Top):** The **Event Title** field. Enter a specific name for this instance of the event (e.g., "Customer Service - October Session").
+    
+- **Red Arrows:** The **Event Type** dropdown. Select the predefined event template you want to schedule from this list.
+    
+- **Purple Arrows:** The **Start/End Date & Time** fields. Use these to set the exact date and time for the event.
+    
+- **Blue Arrows (Bottom):** The **Room/Location**, **Min Attendees**, and **Max Attendees** fields. Use these to specify logistical details for the event.
+    
+
+---
+
+### The Events List
+
+The Events screen provides a comprehensive list of all scheduled events, both past and future. Events are clearly marked with their status, such as "Completed" or "Scheduled."
+![IMG-20250928-WA0005](https://github.com/user-attachments/assets/7fa0a883-2f73-4017-aa38-546bc5d7e83f)
+
+- **Blue Arrows:** Each card represents an individual **Scheduled Event**, showing its title, date, time, and location.
+    
+- **Red Arrow:** The **View Details** button. Click this to open a pop-up with more in-depth information about that specific event.
+    
+
+---
+
+### Event Details
+
+This view provides a complete breakdown of a selected event, including its status, facilitator, precise timings, location, and attendee information.
+![IMG-20250928-WA0006](https://github.com/user-attachments/assets/a47d784c-17ad-48b2-9d7c-06a0ecfc4818)
+
+![alt text](httpss://i.imgur.com/2YcR8tE.jpeg)
+
+- **Blue Arrow:** This pop-up displays all the specific information related to the event you selected, such as the full start and end times, assigned facilitator, location, and attendee counts.
+    
+
+---
+
+### The Event Definitions (All Types) Screen
+
+This screen, labeled "All Types," is where you manage Event Definitions. These are reusable templates that standardize events, saving you time when scheduling.
+![IMG-20250928-WA0010](https://github.com/user-attachments/assets/b9498cf1-7b05-409f-900a-f3eb7d2b77f7)
+
+- **Red Arrow:** Click the **Create Event Type** button to open the form for creating a new event template.
+    
+- **Blue Arrows:** Use the **Search** and **Filter** fields to quickly find specific event definitions from the list.
+    
+- **Green Arrows:** Each card represents an **Event Definition**, showing its name, a brief description, and its standard duration.
+    
+- **Purple Arrows:** Click **View Details** to see a summary of the template. Click **Edit** to open the form and make changes to the template.
+    
+
+---
+
+### Creating an Event Definition
+
+Use this form to build a new reusable event template. Defining an event here allows you to quickly schedule it later without re-entering the same information.
+![IMG-20250928-WA0007](https://github.com/user-attachments/assets/182eda7c-7551-4505-96ee-60593eb2bf3e)
+
+- **Red Arrows:** Fill in the **Event Name**, **Description**, and default **Facilitator** for this event type.
+    
+- **Blue Arrows:** Set the standard **Duration** for the event by entering a number and selecting the unit (minutes, hours, or days).
+    
+- **Purple Arrow:** Click the **Save Definition** button to save the new template to the system.
+    
+
+---
+
+### Editing an Event Definition
+
+This screen allows you to modify the details of an existing event template. Any changes made here will apply to future events scheduled using this definition.
+![IMG-20250928-WA0009](https://github.com/user-attachments/assets/01914843-d1c4-4b8f-a0ed-75aa2e751c6f)
+
+- **Blue Arrows:** The **Event Name**, **Description**, and **Facilitator** fields can be edited here.
+    
+- **Red Arrows:** The **Duration** of the event template can be adjusted.
+    
+- **Green Arrows:** Click **Cancel** to discard your changes. Click **Delete** to permanently remove the event definition. Click **Update Definition** to save your changes.
+    
+
+---
+
+### Event Definition Details
+
+This view provides a quick summary of an event definition's properties without entering the edit mode.
+![IMG-20250928-WA0008](https://github.com/user-attachments/assets/ab6d826a-ffde-4e72-bef9-ed6452ccf313)
+
+- **Blue Arrow:** This pop-up displays the key details of the selected event template, including its name, description, facilitator, duration, and creation information.
+    
+
+---
+
+### The Employee Competency Profile
+
+The Profile screen is divided into two main sections: Completed Competencies and Required Competencies. This allows employees to track their qualifications and identify any outstanding requirements for their role.
+
+#### Completed Competencies
+
+This tab displays a record of all the training and qualifications the employee has successfully earned.
+![IMG-20250928-WA0011](https://github.com/user-attachments/assets/580c5b91-0f2e-49de-98c6-98a23f2bb3f4)
+
+- **Blue Arrows:** Each card represents a **Completed Competency**, showing its name, completion date, expiry date (if applicable), and current status (e.g., Valid).
+    
+- **Red Arrow:** The **Sign Out** button logs the user out of the application.
+    
+
+#### Required Competencies
+
+This tab displays a list of competencies that are required for the employee's position but have not yet been completed.
+![IMG-20250928-WA0012](https://github.com/user-attachments/assets/c58945b1-23b1-4335-a859-768f52bdb0b3)
+
+- **Dark Blue Arrow:** Tapping the **Required Competencies** tab switches to this view.
+    
+- **Blue Arrow:** This area lists any outstanding competencies. In this example, the message indicates the user has no required competencies at the moment.
+    
+- **Red Arrow:** The **Sign Out** button logs the user out of the application.
