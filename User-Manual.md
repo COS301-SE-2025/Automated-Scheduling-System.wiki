@@ -1,5 +1,3 @@
-Of course. Here is the updated user manual with the new "Rules Engine" section added. The Table of Contents has been updated, and the new section has been placed logically at the end of the document.
-
 # Automated Scheduling System - User Manual
 
 Welcome to the user manual for the DISCON Specialists Automated Scheduling System. This guide will walk you through the main features and functionalities of the platform.
