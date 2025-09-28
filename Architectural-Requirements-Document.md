@@ -95,7 +95,7 @@ The following quality attributes (non-functional requirements) are prioritized t
 3.  **🚀 [Performance]**
     > **Definition:** The system must respond to user requests in a timely manner under expected loads. The backend must handle concurrent requests efficiently from different companies.
     >
-    > **Test:** The API response time for 95% of read requests must be under **250ms**.
+    > **Test:** The API response time for 95% of all requests should be <= **500ms**.
 
 | Stimulus Source  | Client/Capstone Team/Comapnies                                                                                                                                                                                                                     |
 | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
