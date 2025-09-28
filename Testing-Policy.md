@@ -99,3 +99,89 @@
 #### Endpoints/Services being called within the system during the testing:
 - Logging in
 - Return a list of the current rules within the system.
+
+### Security Testing:
+#### ZAP Scan
+
+We opted to use ZAP, because it's a free, open-source, and actively maintained dynamic application security testing (DAST) tool.
+<img width="1319" height="406" alt="Screenshot from 2025-09-28 13-38-32" src="https://github.com/user-attachments/assets/e69175ff-16b7-49c2-9dd3-a9134c767759" />
+
+The scan identified 9 security alerts across various severity levels.
+
+<img width="400" height="223" alt="Screenshot from 2025-09-28 13-47-05" src="https://github.com/user-attachments/assets/02da7f63-4ba0-40be-8533-32f9dc4828eb" />
+
+#### High Priority Issues:
+
+Missing Content Security Policy (CSP) - No protection against XSS and data injection attacks
+<img width="1913" height="543" alt="Screenshot from 2025-09-28 13-43-57" src="https://github.com/user-attachments/assets/98fde011-bb6d-4560-ad1c-a789b63d7d1f" />
+
+
+Missing Strict Transport Security (HSTS) - Allows potential man-in-the-middle attacks on HTTPS connections
+<img width="1919" height="556" alt="Screenshot from 2025-09-28 13-44-06" src="https://github.com/user-attachments/assets/88d7cfcf-67ad-4241-a27b-8aaa3fb7a8f3" />
+
+
+Server Information Disclosure - Web server reveals version information that could aid attackers
+<img width="1919" height="556" alt="Screenshot from 2025-09-28 13-44-06" src="https://github.com/user-attachments/assets/80470c0c-da06-4dde-84fe-b5f555c0c67a" />
+
+
+Missing X-Content-Type-Options Header - Enables MIME-sniffing vulnerabilities in older browsers
+<img width="1919" height="570" alt="Screenshot from 2025-09-28 13-44-26" src="https://github.com/user-attachments/assets/13f30b26-e1d1-40b9-97cc-ea5e4989bd91" />
+
+#### Medium Priority Issues:
+
+Timestamp Disclosure - Unix timestamp exposed (1473231341 = Sept 7, 2016)
+<img width="1919" height="579" alt="Screenshot from 2025-09-28 13-44-19" src="https://github.com/user-attachments/assets/de412243-05bd-407c-8c6d-7cda8ef4e9a0" />
+
+
+Information Disclosure via Comments - However after analysis no comments expose anything sensitive.
+<img width="1914" height="590" alt="Screenshot from 2025-09-28 13-44-36" src="https://github.com/user-attachments/assets/c1eca505-de01-44f2-a451-f43a638e573a" />
+
+
+Cache Control Issues - however no sensitive data was retrieved from cache
+<img width="1919" height="573" alt="Screenshot from 2025-09-28 13-44-53" src="https://github.com/user-attachments/assets/85668751-4549-4ec9-b8bb-b7e45baae70d" />
+
+#### Risk Assessment
+
+The web application currently demonstrates a medium risk posture. While no active exploitation was observed, the absence of essential security headers and the presence of information disclosure issues represent exploitable weaknesses. We have contacted our server admin to make changes to fix those vulnerabilities since.
+![Uploading Screenshot from 2025-09-28 15-10-36.png…]()
+
+#### NMAP Scan
+Our HTTPS service shows excellent security configuration:
+<img width="1066" height="136" alt="image" src="https://github.com/user-attachments/assets/2e65f52f-6f92-4378-a337-e27a3340e872" />
+
+
+All major security headers present: HSTS, X-Frame-Options (DENY), X-Content-Type-Options (nosniff), X-XSS-Protection
+Proper SSL certificate with valid dates (expires Dec 2, 2025)
+Modern nginx server (1.18.0) with good configuration
+
+Concerning Issues - HTTP (Port 80):
+Our HTTP service (Kestrel/.NET Core) has some security gaps:
+
+The nmap scan shows the same vulnerality that was found by ZAP and will be fixed.
+<img width="902" height="206" alt="image" src="https://github.com/user-attachments/assets/18c3dd7e-9374-4200-8c4c-6eb7b2d414f4" />
+
+
+Comments are found from libraries we use, but none exploit any sensitive information:
+<img width="783" height="534" alt="image" src="https://github.com/user-attachments/assets/5e9f6f6f-8a15-44f1-b73d-81143fcb3406" />
+
+Potentially vulnerable to DDOS attacks:
+
+<img width="774" height="239" alt="image" src="https://github.com/user-attachments/assets/a6ed326c-2388-48f2-af40-eed2528ed67b" />
+
+
+
+#### Manual login, cookie and header checks
+Checking source for secret reveals no sensitive data.
+<img width="1207" height="720" alt="image" src="https://github.com/user-attachments/assets/ece65bc8-ddbf-4494-93c2-a8b5eb1919c4" />
+
+
+Our authToken is stored in localStorage, but we can account for that vulnerability by refreshing sessions regularly.
+<img width="1305" height="148" alt="Screenshot from 2025-09-28 14-51-42" src="https://github.com/user-attachments/assets/82bdb252-4766-41d8-b75c-66bcae8207a0" />
+
+
+Manually checking http headers reveal the following - keep in mind these have been fixed:
+Missing Content Security Policy (CSP) - No content-security-policy header, which is a major modern security control
+Server header reveals technology stack - nginx/1.18.0 (Ubuntu) gives attackers information about your server software and OS version
+No Referrer Policy - Missing referrer-policy header to control referrer information leakage
+<img width="570" height="346" alt="image" src="https://github.com/user-attachments/assets/9e2bb9a7-645e-4091-af08-6f957107866f" />
+
