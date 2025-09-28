@@ -1,10 +1,9 @@
 ## Table of contents
-1. Overall Project & Repository Standards 
-2. Backend (Go) standards
-3. Frontend standards
-4. Automated CI/CD
-5. Overall file/code and repository structure
-
+- 1. Overall Project & Repository Standards
+- 2. Backend (Go) standards
+- 3. Frontend standards
+- 4. Automated CI/CD
+- 5. Overall code and repository structure
 
 ### 🏛️ **1. Overall Project & Repository Standards**
 
@@ -31,20 +30,20 @@
     * **Project Layout**: The code is organized with a clear separation of concerns. By placing runnable commands in our [`cmd/`](https://github.com/COS301-SE-2025/Automated-Scheduling-System/tree/dev/cmd) file and shared backend logic in our [`internal/`](https://github.com/COS301-SE-2025/Automated-Scheduling-System/tree/dev/internal) folder.
     * **Naming Conventions**: Standard Go conventions are followed, such as :
 	    * **CamelCase** for variables and functions. 
-		    * ![Pasted image 20250627115600](https://github.com/user-attachments/assets/e726b7e1-db80-4caa-81a2-f236dd181f0c)
+		    * ![[Pasted image 20250627115600.png]]
 	    * **Lowercase and single-word** names for packages. 
-		    * ![Pasted image 20250627115619](https://github.com/user-attachments/assets/40ca471e-cf67-49ce-9321-8c80d46dff60)
+		    * ![[Pasted image 20250627115619.png]]
 	    * **PascalCase** for exported struct fields and interface names.
-		    * ![Pasted image 20250627115743](https://github.com/user-attachments/assets/4c19fd66-80c3-47c8-b627-3632e39f4f2c)
+		    * ![[Pasted image 20250627115743.png]]
 
 *   **Testing**:
     * **File Convention**: Test files consistently use the `_test.go` suffix (e.g., `user_test.go`, `engine_test.go`).
-	    * ![Pasted image 20250627115918](https://github.com/user-attachments/assets/4a3b420c-c47c-41d0-89d7-48801a9dc339)
-	    * ![Pasted image 20250627115930](https://github.com/user-attachments/assets/60ac9d00-4c07-4eab-95b8-6dacfb9fd533)
-    * **Test Separation**: The [`Makefile`](c:\Users\marco\OneDrive\Documents\GitHub\Automated-Scheduling-System\Makefile) used throughout the system defines separate commands for running all tests (`make test`), unit tests (`make utest`), and integration tests (`make itest`).
-	    * ![Pasted image 20250627120032](https://github.com/user-attachments/assets/eb9a1738-6c1a-4ca8-b17e-7f498f12915a)
-	    * ![Pasted image 20250627120101](https://github.com/user-attachments/assets/5abf9a2c-35eb-482d-855b-2f9b4a4fda16)
-	    * ![Pasted image 20250627120124](https://github.com/user-attachments/assets/2b7dffa4-80c8-4aa4-b26a-ac286410e9a2)
+	    * ![[Pasted image 20250627115918.png]]
+	    * ![[Pasted image 20250627115930.png]]
+    * **Test Separation**: The [`Makefile`](c:\Users\marco\OneDrive\Documents\GitHub\Automated-Scheduling-System\Makefile) uses throughout the system defines separate commands for running all tests (` make test`), unit tests (`make utest`), and integration tests (`make itest`).
+	    * ![[Pasted image 20250627120124.png]]
+	    * ![[Pasted image 20250627120032.png]]
+	    * ![[Pasted image 20250627120101.png]]
 
 ---
 
@@ -73,6 +72,9 @@
     * Build and test the Go and React applications (`go-test.yml`).
     * Run linters for both backend and frontend code.
     * Create new releases when tags are pushed (`release.yml`).
+
+
+---
 
 ### 📂 5. Overall file/code and repository structure
 
@@ -170,5 +172,14 @@ Automated-Scheduling-System/
 │   │   └── ...         # Other frontend code
 │   └── ...             # Configs, styles, etc.
 │
+├── mobile/           
+│   ├── public/         # Static assets
+│   ├── app/            # Navigation for mobile app
+│   ├── src/            # App source code
+│   │   ├── components/ # UI components
+│   │   ├── services/   # API request files
+│
 └── ...                 # Project configs, docs, etc.
 ```
+
+> In summary, the project is structured with a modular backend (Go), a client side frontend (React/TypeScript) and mobile frontend (REACT Native/TypeScript), and a clear separation of concerns.
