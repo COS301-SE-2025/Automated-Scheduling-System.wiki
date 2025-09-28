@@ -41,7 +41,19 @@ Welcome to the user manual for the DISCON Specialists Automated Scheduling Syste
     - [The Trigger Block](#the-trigger-block)
     - [The Conditions Block](#the-conditions-block)
     - [The Actions Block](#the-actions-block)
-
+12. [Mobile Application](https://www.google.com/url?sa=E&q=%2311-mobile-application)
+    - [The Mobile Dashboard](https://www.google.com/url?sa=E&q=%23the-mobile-dashboard)        
+    - [The Mobile Calendar](https://www.google.com/url?sa=E&q=%23the-mobile-calendar)        
+        - [Scheduling an Event](https://www.google.com/url?sa=E&q=%23scheduling-an-event)            
+    - [The Mobile Events List](https://www.google.com/url?sa=E&q=%23the-mobile-events-list)        
+        - [Event Details](https://www.google.com/url?sa=E&q=%23event-details)            
+    - [The Mobile Event Definitions (All Types) Screen](https://www.google.com/url?sa=E&q=%23the-mobile-event-definitions-all-types-screen)        
+        - [Creating an Event Definition](https://www.google.com/url?sa=E&q=%23creating-an-event-definition-mobile)            
+        - [Editing an Event Definition](https://www.google.com/url?sa=E&q=%23editing-an-event-definition-mobile)            
+        - [Event Definition Details](https://www.google.com/url?sa=E&q=%23event-definition-details)            
+    - [The Employee Competency Profile](https://www.google.com/url?sa=E&q=%23the-employee-competency-profile)        
+        - [Completed Competencies](https://www.google.com/url?sa=E&q=%23completed-competencies)            
+        - [Required Competencies](https://www.google.com/url?sa=E&q=%23required-competencies)
 ---
 ## General Interface Elements
 
@@ -468,7 +480,7 @@ The Actions Block defines what the system should do when the trigger fires and a
 *   **Blue Arrow:** Fill in the **Parameters** for the selected action. For a notification, this would include recipients, subject, and the message body.
 *   **Red Arrow:** Click the **`+`** icon to add another action to the block. This allows the rule to perform multiple tasks at once.
 
-## Mobile App
+## 11. Mobile App
 
 ### The Dashboard
 
