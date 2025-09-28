@@ -41,17 +41,17 @@ Welcome to the user manual for the DISCON Specialists Automated Scheduling Syste
     - [The Trigger Block](#the-trigger-block)
     - [The Conditions Block](#the-conditions-block)
     - [The Actions Block](#the-actions-block)
-12. [Mobile Application](#mobile-application)
-    - [Mobile Dashboard](#mobile-dashboard)
-    - [Mobile Calendar](#mobile-calendar)
+12. [Mobile Application](#11-mobile-app)
+    - [The Mobile Dashboard](#the-mobile-dashboard)
+    - [The Mobile Calendar](#the-mobile-calendar)
     - [Scheduling an Event (Mobile)](#scheduling-an-event-mobile)
-    - [Mobile Events List](#mobile-events-list)
+    - [The Mobile Events List](#the-mobile-events-list)
     - [Event Details (Mobile)](#event-details-mobile)
-    - [Mobile Event Definitions (All Types)](#mobile-event-definitions-all-types)
+    - [The Mobile Event Definitions (All Types)](#the-mobile-event-definitions-all-types)
     - [Creating an Event Definition (Mobile)](#creating-an-event-definition-mobile)
     - [Editing an Event Definition (Mobile)](#editing-an-event-definition-mobile)
     - [Event Definition Details (Mobile)](#event-definition-details-mobile)
-    - [Employee Competency Profile (Mobile)](#employee-competency-profile-mobile)
+    - [The Employee Competency Profile (Mobile)](#the-employee-competency-profile-mobile)
     - [Completed Competencies (Mobile)](#completed-competencies-mobile)
     - [Required Competencies (Mobile)](#required-competencies-mobile)
 ---
@@ -482,7 +482,7 @@ The Actions Block defines what the system should do when the trigger fires and a
 
 ## 11. Mobile App
 
-### The Dashboard
+### The Mobile Dashboard
 
 The Dashboard is the first screen you see after logging in. It serves as your main hub, providing a quick overview of your upcoming activities and shortcuts to the most important sections of the application.  
 <img width="350" height="746" alt="Dashboard Screen" src="https://github.com/user-attachments/assets/aaf4678d-c9a3-4ebb-b679-005ed95e6972" />
@@ -500,7 +500,7 @@ The Dashboard is the first screen you see after logging in. It serves as your ma
 
 ---
 
-### The Calendar
+### The Mobile Calendar 
 
 The Calendar provides a visual, monthly overview of all company events. From here, you can navigate through different months and initiate the event scheduling process.  
 <img width="350" height="746" alt="Calendar Screen" src="https://github.com/user-attachments/assets/835c2577-18e8-4641-a4cf-c3b238c7b656" />
@@ -514,7 +514,7 @@ The Calendar provides a visual, monthly overview of all company events. From her
 
 ---
 
-### Scheduling an Event
+### Scheduling an Event (Mobile)
 
 This screen appears when you tap "Schedule Event." It allows you to fill in all the necessary details to place a new event on the company calendar, based on a pre-existing Event Type.  
 <img width="350" height="746" alt="Schedule Event Form" src="https://github.com/user-attachments/assets/f45c6fec-3302-495f-aa3b-f47d0da65a67" />
@@ -530,7 +530,7 @@ This screen appears when you tap "Schedule Event." It allows you to fill in all 
 
 ---
 
-### The Events List
+### The Mobile Events List
 
 The Events screen provides a comprehensive list of all scheduled events, both past and future. Events are clearly marked with their status, such as "Completed" or "Scheduled."  
 <img width="350" height="746" alt="Events List Screen" src="https://github.com/user-attachments/assets/7fa0a883-2f73-4017-aa38-546bc5d7e83f" />
@@ -542,7 +542,7 @@ The Events screen provides a comprehensive list of all scheduled events, both pa
 
 ---
 
-### Event Details
+### Event Details (Mobile)
 
 This view provides a complete breakdown of a selected event, including its status, facilitator, precise timings, location, and attendee information.  
 <img width="350" height="746" alt="Event Details Modal" src="https://github.com/user-attachments/assets/a47d784c-17ad-48b2-9d7c-06a0ecfc4818" />
@@ -552,7 +552,7 @@ This view provides a complete breakdown of a selected event, including its statu
 
 ---
 
-### The Event Definitions (All Types) Screen
+### The Mobile Event Definitions (All Types)
 
 This screen, labeled "All Types," is where you manage Event Definitions. These are reusable templates that standardize events, saving you time when scheduling.  
 <img width="350" height="746" alt="Event Definitions Screen" src="https://github.com/user-attachments/assets/b9498cf1-7b05-409f-900a-f3eb7d2b77f7" />
@@ -568,7 +568,7 @@ This screen, labeled "All Types," is where you manage Event Definitions. These a
 
 ---
 
-### Creating an Event Definition
+### Creating an Event Definition (Mobile)
 
 Use this form to build a new reusable event template. Defining an event here allows you to quickly schedule it later without re-entering the same information.  
 <img width="350" height="746" alt="Create Event Definition Form" src="https://github.com/user-attachments/assets/182eda7c-7551-4505-96ee-60593eb2bf3e" />
@@ -582,7 +582,7 @@ Use this form to build a new reusable event template. Defining an event here all
 
 ---
 
-### Editing an Event Definition
+### Editing an Event Definition (Mobile)
 
 This screen allows you to modify the details of an existing event template. Any changes made here will apply to future events scheduled using this definition.  
 <img width="350" height="746" alt="Edit Event Definition Form" src="https://github.com/user-attachments/assets/01914843-d1c4-4b8f-a0ed-75aa2e751c6f" />
@@ -596,7 +596,7 @@ This screen allows you to modify the details of an existing event template. Any 
 
 ---
 
-### Event Definition Details
+### Event Definition Details (Mobile)
 
 This view provides a quick summary of an event definition's properties without entering the edit mode.  
 <img width="350" height="746" alt="Event Definition Details Modal" src="https://github.com/user-attachments/assets/ab6d826a-ffde-4e72-bef9-ed6452ccf313" />
@@ -606,11 +606,11 @@ This view provides a quick summary of an event definition's properties without e
 
 ---
 
-### The Employee Competency Profile
+### The Employee Competency Profile (Mobile)
 
 The Profile screen is divided into two main sections: Completed Competencies and Required Competencies. This allows employees to track their qualifications and identify any outstanding requirements for their role.
 
-#### Completed Competencies
+#### Completed Competencies (Mobile)
 
 This tab displays a record of all the training and qualifications the employee has successfully earned.  
 <img width="350" height="746" alt="Completed Competencies Profile" src="https://github.com/user-attachments/assets/580c5b91-0f2e-49de-98c6-98a23f2bb3f4" />
@@ -620,7 +620,7 @@ This tab displays a record of all the training and qualifications the employee h
 - **Red Arrow:** The **Sign Out** button logs the user out of the application.
     
 
-#### Required Competencies
+#### Required Competencies (Mobile)
 
 This tab displays a list of competencies that are required for the employee's position but have not yet been completed.  
 <img width="350" height="746" alt="Required Competencies Profile" src="https://github.com/user-attachments/assets/c58945b1-23b1-4335-a859-768f52bdb0b3" />
