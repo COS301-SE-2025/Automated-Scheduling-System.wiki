@@ -61,10 +61,22 @@
 	- Files meant only for integration testing include the build tag `//go:build !unit`. and can be run using the command `go test ./internal/`
 
 ### 2.3 End-To-End Testing
-- Objective
-- Technology 
-- Process
-- Output
+#### **Objective**
+- End-to-end testing ensures that the entire system functions as intended by simulating from front to backend scenarios. This involves checking the application's behaviour during user interactions, ensuring that data is correctly passed between components.
+
+- The objective of this testing process is to detect any issues that might arise during  the actual usage of the system and not only between the API and the database, such as functional errors and system integration problems. By verifying the application's functionality from user interfaces to backend databases, end-to-end testing allows us to verify that the system should perform correctly in when deployed and in production.
+
+#### **Technology** 
+- #### Cypress:
+	- **Cypress** was our technology of choice for creating and running E2E tests.  We chose cypress due to it being a modern, all-in-one JavaScript-based framework built for testing anything that runs in a browser. Cypress tests were also integrate into our workflow such that whenever any new code was to be merged into `dev` we could verify that Cypress testing occurred on this new code and did not break anything. 
+#### **Example**
+
+<img width="845" height="446" alt="Cypress test" src="https://github.com/user-attachments/assets/7c8cb91e-e99b-4d3a-bd8c-287f7401dc53" />
+
+<img width="886" height="406" alt="Cypress test_2" src="https://github.com/user-attachments/assets/7022be98-ebb2-475b-8b82-d1b402683948" />
+
+- As we can see by the screenshot above this cypress test is used to test user management. It sets the `authToken` for the user, using a mock auth token and calls the employee profile endpoint. Then all of the `cy.intercept` calls are made to ensure the test runs correctly on all of the endpoints and if a user us able to create a user, update a user and delete a user.
+
 ---
 ## 3. Automated tests
 - Tests are automated within our system through the use of GitHub actions. This Action is run every time a team member is trying to merge new code into our default `dev` branch through the user of a Pull Request.
@@ -89,9 +101,9 @@
 - For the performance testing of our system we have chosen to use `Jmeter` to simulate different loads on our system to test if concurrent usage from multiple users causes any major failures or slow speeds. `Jmeter` allows us to efficiently look at stress testing, and is a great performance measurement for our API.
 #### Thread Groups:
 - This is the main feature of JMeter's performance testing setup. A thread group represents a number of users (or threads) that are going to simulate requests to the application.
-	- In our current setup, we use 10 threads, simulating 10 users interacting with the application concurrently.
-	- The ramp-up period is set to 1 minute , meaning the 10 users will start their requests within a 1 minute interval.    
-	- Test duration is set to 60 seconds, meaning the 10 concurrent users will navigate the application in their own way for 60 seconds.
+	- In our current setup, we use 50 threads, simulating 50 users interacting with the application concurrently.
+	- The ramp-up period is set to 1 minute , meaning the 50 users will start their requests within a 1 minute interval.    
+	- The Loop count is set to 5, meaning that each user will try and complete all of their tasks (call of the endpoints) 5 times.
 
 #### Endpoints/Services being called within the system during the Jmeter testing:
 - POST login
@@ -122,6 +134,36 @@
 - Create a Competency Type
 - Create a Role
 - Create a Job Position
+
+### Jmeter Report of our system:
+
+#### Failed vs. Passed Responses:
+
+<img width="811" height="305" alt="Jmeter pie chart" src="https://github.com/user-attachments/assets/5a819017-8d4a-4903-aa92-7d31953f8dbd" />
+
+- The reason for the failed requests is due to error handling. The API ensures that duplicate instances of a Competency, Competency Type, Role and Job Position cannot be created, which occurs when threads create a New type of each these at the same millisecond.
+
+#### Statistics:
+
+<img width="1614" height="568" alt="Jmeter stats" src="https://github.com/user-attachments/assets/b0d821ab-db9b-4c3e-9b77-395e4985e983" />
+
+- The statistics show us exactly how many times each endpoint was called and its success vs. failure rate.
+
+#### Response Times Over Time:
+
+<img width="1636" height="584" alt="Jmeter response times" src="https://github.com/user-attachments/assets/3b55a682-7761-418b-9606-9f86a5fdfb39" />
+
+- The graph above indicates how long each endpoint takes to responds to a request over the entire testing suites time period. we can see that the Login endpoint takes the longest due to the extraction of an auth token for a user to get send in all subsequent requests.
+
+#### Response Time Overview:
+
+<img width="1634" height="539" alt="Jmeter Response Time overview" src="https://github.com/user-attachments/assets/12477934-5fba-4cc5-a7ac-048c4153a4a1" />
+
+- As we can see for all the successful requests our API is able to respond within a time of less than or equal to 500ms, which achieves our quality requirement of performance as well as scalability. 
+
+### Overview:
+- The Jmeter Performance tests allowed us to see that our API is able to handle intensive loads of multiple users interacting with the system at the same time. Meaning that even with numerous concurrent requests to the same endpoints our system is still able to respond in a timely manner. Looking at the response times graph we can see that the time it takes for the application to respond does increase, but very marginally, meaning that the system is highly scalable allowing for and more users to use it efficiently.
+
 
 ### Security Testing:
 #### ZAP Scan
