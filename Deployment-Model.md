@@ -2,7 +2,8 @@
 
 #### Please open in new tab for ease of viewing
 
-<img width="1500" height="550" alt="Deployment_mode_Refinedl" src="https://github.com/user-attachments/assets/3a912204-7632-4cd2-8e5e-61c5257dc330" />
+<img width="2094" height="550" alt="image" src="https://github.com/user-attachments/assets/65f063f8-f37a-4702-8b84-7fcdbb7493b7" />
+
 
 ### System Deployment Overview
 
