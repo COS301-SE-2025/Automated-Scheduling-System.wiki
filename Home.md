@@ -3,17 +3,17 @@
 Welcome. Use the links below to navigate the wiki.
 
 ## Core Documents
-- Architectural Requirements: [Architectural-Requirements-Document.md](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Architectural-Requirements-Document.md)
-- Software Requirements Specification: [Software-Requirements-Specification.md](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Software-Requirements-Specification.md)
-- Domain Model: [Domain-Model.md](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Domain-Model.md)
-- Deployment Model: [Deployment-Model.md](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Deployment-Model.md)
+- Architectural Requirements: [Architectural-Requirements-Document](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Architectural-Requirements-Document)
+- Software Requirements Specification: [Software-Requirements-Specification](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Software-Requirements-Specification)
+- Domain Model: [Domain-Model](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Domain-Model)
+- Deployment Model: [Deployment-Model](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Deployment-Model)
 
 ## Engineering & Process
-- CI/CD Workflow: [CI-CD-Workflow.md](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/CI-CD-Workflow.md)
-- Coding Standards: [Coding-Standards-Document.md](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Coding-Standards-Document.md)
-- Testing Policy: [Testing-Policy.md](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Testing-Policy.md)
-- Common Commands: [Common-Commands.md](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Common-Commands.md)
+- CI/CD Workflow: [CI-CD-Workflow](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/CI-CD-Workflow)
+- Coding Standards: [Coding-Standards-Document](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Coding-Standards-Document)
+- Testing Policy: [Testing-Policy](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Testing-Policy)
+- Common Commands: [Common-Commands](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Common-Commands)
 
 ## Installation & Usage
-- Technical Installation Manual: [Technical-Installation-Manual.md](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Technical-Installation-Manual.md)
-- User Manual: [User-Manual.md](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/User-Manual.md)
+- Technical Installation Manual: [Technical-Installation-Manual](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/Technical-Installation-Manual)
+- User Manual: [User-Manual](https://github.com/COS301-SE-2025/Automated-Scheduling-System/wiki/User-Manual)
